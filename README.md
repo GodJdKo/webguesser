@@ -25,7 +25,11 @@ Aucune installation. Le jeu est 100 % navigateur (HTML/CSS/JS, pas de build).
 
 Si le domaine n'existe plus ou si aucune capture n'arrive, le jeu prend automatiquement un autre site, sans compter de manche. Le bouton « Changer de site » fait pareil à la main.
 
-## Afficher les vrais sites
+## Extension (recommandé)
+
+Avec l'extension (dossier `extension/`, voir son README), le site s'ouvre dans l'onglet et l'interface du jeu flotte par-dessus. Le bouton « Jouer » du site la détecte tout seul.
+
+## Afficher les vrais sites (sans extension)
 
 Par défaut (sans proxy perso), chaque site s'ouvre en vrai dans une fenêtre à côté du jeu, réutilisée à chaque manche. Le jeu garde la carte, le score et une capture en aperçu. Si le navigateur bloque la fenêtre, un bouton « Ouvrir le site » apparaît. L'adresse est alors visible dans la fenêtre du site, donc il n'y a pas de pénalité pour la voir.
 

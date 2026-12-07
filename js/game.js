@@ -31,7 +31,23 @@ function syncMenu() {
     document.querySelector('[data-group="question"] [data-value="where"]').click();
   }
 }
-$("#btn-start").onclick = () => { prepareSiteWindow(); startGame(); };
+$("#btn-start").onclick = () => {
+  // Extension installée : la partie se joue dans cet onglet, l'interface flotte sur le vrai site.
+  if (document.documentElement.dataset.webguesserExt) {
+    window.postMessage({ wg: "ext-start", settings: { ...settings } }, "*");
+    $("#btn-start").textContent = "Lancement…";
+    return;
+  }
+  prepareSiteWindow();
+  startGame();
+};
+// Indique dans le menu si l'extension est détectée (son script s'exécute après le chargement de la page).
+setTimeout(() => {
+  const ext = !!document.documentElement.dataset.webguesserExt;
+  $("#ext-status").innerHTML = ext
+    ? "✅ Extension détectée : le site s'ouvrira dans cet onglet, avec l'interface par-dessus."
+    : 'Sans extension, le site s\'ouvre dans une fenêtre à part. <a href="https://github.com/GodJdKo/webguesser/tree/main/extension#readme" target="_blank" rel="noopener">Installer l\'extension</a> pour avoir l\'interface par-dessus le site.';
+}, 800);
 $("#btn-again").onclick = () => show("menu");
 
 function show(name) {

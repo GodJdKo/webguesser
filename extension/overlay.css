@@ -1,0 +1,36 @@
+:root { --bg: rgba(15,17,21,.93); --line: #2a2f3a; --text: #e8e8ea; --muted: #9097a6; --accent: #5ad19a; --bad: #ef6b6b; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+body { font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--text); }
+.panel {
+  height: 100%; display: flex; flex-direction: column; gap: 8px; padding: 10px;
+  background: var(--bg); border: 1px solid rgba(255,255,255,.1); border-radius: 12px; overflow: auto;
+}
+.head { display: flex; align-items: center; gap: 6px; }
+.logo { font-weight: 800; } .logo b { color: var(--accent); }
+.hud { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.sp { flex: 1; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.head button {
+  padding: 4px 8px; border-radius: 6px; border: 1px solid var(--line); background: transparent;
+  color: var(--muted); font-size: 12px; white-space: nowrap;
+}
+.head .icon { width: 28px; padding: 4px 0; }
+.msg { margin: 0; color: var(--muted); font-size: 13px; }
+.msg:empty { display: none; }
+#map-wrap { flex: 1; min-height: 160px; }
+#map { height: 100%; border-radius: 8px; background: #a9c6dd; cursor: crosshair; }
+.types { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.type { padding: 7px 9px; border-radius: 8px; text-align: left; font-size: 13px; background: rgba(0,0,0,.35); border: 2px solid var(--line); }
+.type.selected { border-color: var(--accent); }
+.type.correct { border-color: var(--accent); background: #12301f; }
+.type.wrong { border-color: var(--bad); background: #331616; }
+.primary { width: 100%; padding: 10px; border: 0; border-radius: 8px; background: var(--accent); color: #0b1a12; font-weight: 700; font-size: 15px; }
+.primary:disabled { opacity: .4; cursor: not-allowed; }
+.secondary { width: 100%; margin-top: 6px; padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: transparent; }
+.result-title { margin: 0 0 4px; font-size: 18px; font-weight: 700; }
+.lines p { margin: 2px 0; color: var(--muted); font-size: 13px; }
+.lines a, #end-list a { color: var(--accent); }
+.big { font-size: 28px; font-weight: 800; color: var(--accent); margin: 0; }
+#end-list { padding-left: 20px; font-size: 13px; }
+[hidden] { display: none !important; }

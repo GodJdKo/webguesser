@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "WebGuesser",
+  "version": "0.1.0",
+  "description": "Ouvre un site au hasard dans l'onglet et ajoute par-dessus l'interface du jeu WebGuesser : devine où il est hébergé ou quel type de site c'est.",
+  "permissions": ["storage", "webNavigation"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "bg.js",
+    "scripts": ["shared.js", "bg.js"]
+  },
+  "action": {
+    "default_title": "WebGuesser",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["overlay.html"], "matches": ["<all_urls>"] }
+  ],
+  "browser_specific_settings": {
+    "gecko": { "id": "webguesser@godjdko.github.io", "strict_min_version": "121.0" }
+  }
+}
