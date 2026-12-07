@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 280px; margin: 0; padding: 14px; font: 14px system-ui, sans-serif; background: #0f1115; color: #e8e8ea; }
+    h1 { font-size: 18px; margin: 0 0 10px; } h1 b { color: #5ad19a; }
+    label { display: block; margin: 6px 0; }
+    p { color: #9097a6; font-size: 12px; margin: 10px 0 4px; }
+    button { width: 100%; margin-top: 12px; padding: 10px; border: 0; border-radius: 8px; background: #5ad19a; color: #0b1a12; font-weight: 700; font-size: 15px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Web<b>Guesser</b></h1>
+  <p>Source</p>
+  <label><input type="radio" name="source" value="safe" checked> Petit web</label>
+  <label><input type="radio" name="source" value="hardcore"> Hardcore (aucun filtre)</label>
+  <p>Question</p>
+  <label><input type="radio" name="question" value="where" checked> Où est-il hébergé ?</label>
+  <label><input type="radio" name="question" value="what"> Quel type de site ?</label>
+  <button id="go">Jouer dans cet onglet</button>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

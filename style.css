@@ -142,3 +142,5 @@ body.ui-hidden .show-ui { display: block; }
 .vote-cats .type { font-size: 13px; padding: 6px 8px; }
 .vote-report .small { font-size: 12px; padding: 3px 8px; margin: 2px; }
 .vote-report .small.selected { border-color: var(--bad); color: var(--bad); }
+.ext-status { color: var(--muted); font-size: 14px; }
+.ext-status a { color: var(--accent); }

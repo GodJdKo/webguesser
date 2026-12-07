@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>WebGuesser</title>
+  <link rel="stylesheet" href="lib/leaflet.css">
+  <link rel="stylesheet" href="overlay.css">
+</head>
+<body>
+  <div class="panel">
+    <div class="head">
+      <span class="logo">Web<b>Guesser</b></span>
+      <span id="hud" class="hud"></span>
+      <span class="sp"></span>
+      <button id="btn-skip" title="Le site ne marche pas ? On en prend un autre, sans perdre la manche">Changer</button>
+      <button id="btn-hide" title="Masquer l'interface (touche H)">Masquer (H)</button>
+      <button id="btn-quit" class="icon" title="Quitter la partie">✕</button>
+    </div>
+    <p id="msg" class="msg"></p>
+    <div id="map-wrap" hidden><div id="map"></div></div>
+    <div id="types" class="types" hidden></div>
+    <button id="btn-guess" class="primary" hidden disabled>Valider</button>
+    <div id="result" hidden>
+      <p id="result-title" class="result-title"></p>
+      <div id="result-lines" class="lines"></div>
+      <button id="btn-next" class="primary">Manche suivante</button>
+    </div>
+    <div id="end" hidden>
+      <p id="end-score" class="big"></p>
+      <ol id="end-list"></ol>
+      <button id="btn-replay" class="primary">Rejouer</button>
+      <button id="btn-menu" class="secondary">Menu du jeu</button>
+    </div>
+  </div>
+  <script src="lib/leaflet.js"></script>
+  <script src="lib/topojson-client.min.js"></script>
+  <script src="shared.js"></script>
+  <script src="overlay.js"></script>
+</body>
+</html>
