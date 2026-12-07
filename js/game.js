@@ -25,11 +25,6 @@ document.querySelectorAll(".choices").forEach(group => {
 function syncMenu() {
   const hardcore = settings.source === "hardcore";
   $("#hardcore-warning").hidden = !hardcore;
-  const whatBtn = document.querySelector('[data-group="question"] [data-value="what"]');
-  whatBtn.disabled = hardcore;
-  if (hardcore && settings.question === "what") {
-    document.querySelector('[data-group="question"] [data-value="where"]').click();
-  }
 }
 $("#btn-start").onclick = () => {
   // Extension installée : la partie se joue dans cet onglet, l'interface flotte sur le vrai site.
@@ -108,13 +103,33 @@ async function nextRound(reroll = false, reason = "") {
 
   try {
     if (settings.source === "hardcore") {
-      setLoading("Recherche d'un site au hasard…");
-      const found = await findLiveDomain(n => isCurrent() && setLoading(`Exploration du web : ${n} domaines testés…`), isCurrent);
+      setLoading("Tirage d'un site de la collection hardcore…");
+      const site = await pickHardcoreSite(settings.question, state.used);
       if (!isCurrent()) return;
-      if (!found) throw new Error("Aucun domaine trouvé, réessaie.");
-      r.url = "http://" + found.domain + "/";
-      r.source = "Domaine tiré au hasard";
-      r.truth = geolocateIP(found.ip).then(g => ({ ...g, ip: found.ip, live: true, cdn: CDN_HINTS.test(g.org || "") }));
+      if (site) {
+        state.used.add(site.u);
+        r.url = site.u;
+        r.hc = site;
+        r.iframeOK = site.iframe ?? null;
+        r.source = `Collection hardcore (${HC.sites.length} sites trouvés au hasard)`;
+        r.truth = Promise.resolve(hcTruth(site));
+        setLoading("Vérification du site…");
+        let ip;
+        try { ip = await resolveA(site.d); } catch (e) { ip = "dns-injoignable"; }
+        if (!isCurrent()) return;
+        if (!ip) { hcVote(site.d, { report: "mort" }); return skipSite("domaine introuvable"); }
+      } else if (settings.question === "where") {
+        // Collection pas encore disponible : on cherche un domaine au hasard en direct.
+        setLoading("Recherche d'un site au hasard…");
+        const found = await findLiveDomain(n => isCurrent() && setLoading(`Exploration du web : ${n} domaines testés…`), isCurrent);
+        if (!isCurrent()) return;
+        if (!found) throw new Error("Aucun domaine trouvé, réessaie.");
+        r.url = "http://" + found.domain + "/";
+        r.source = "Domaine tiré au hasard";
+        r.truth = geolocateIP(found.ip).then(g => ({ ...g, ip: found.ip, live: true, cdn: CDN_HINTS.test(g.org || "") }));
+      } else {
+        throw new Error("la collection hardcore n'est pas encore disponible");
+      }
     } else {
       let site = null;
       // Marginalia : l'API publique ne répond plus (testé le 7 décembre 2026), désactivée pour l'instant.
@@ -342,6 +357,7 @@ function resetRoundUI() {
   $("#btn-guess").disabled = true;
   $("#btn-guess").hidden = false;
   $("#result").hidden = true;
+  $("#vote").hidden = true;
   document.querySelectorAll(".type").forEach(b => b.className = "type");
   if (map) {
     if (guessMarker) { map.removeLayer(guessMarker); guessMarker = null; }
@@ -406,7 +422,7 @@ function initMap() {
 function buildTypeButtons() {
   const box = $("#types");
   box.innerHTML = "";
-  for (const [key, label] of Object.entries(TYPES)) {
+  for (const [key, label] of Object.entries(settings.source === "hardcore" ? HC_TYPES : TYPES)) {
     const b = document.createElement("button");
     b.className = "type";
     b.dataset.type = key;
@@ -430,7 +446,15 @@ $("#btn-guess").onclick = async () => {
   $("#btn-guess").disabled = true;
   let points = 0, title = "", details = "";
 
-  if (settings.question === "what") {
+  if (settings.question === "what" && r.hc) {
+    let correct;
+    ({ points, title, details, correct } = await hcScoreWhat(r));
+    if (id !== roundId) return;
+    if (correct) {
+      document.querySelector(`.type[data-type="${correct}"]`)?.classList.add("correct");
+      if (correct !== r.guess) document.querySelector(`.type[data-type="${r.guess}"]`)?.classList.add("wrong");
+    }
+  } else if (settings.question === "what") {
     const ok = r.guess === r.type;
     points = ok ? MAX_POINTS : 0;
     document.querySelector(`.type[data-type="${r.type}"]`).classList.add("correct");
@@ -486,6 +510,7 @@ function finishRound(r, points, title, details) {
   $("#panel").classList.add("open");
   $("#panel").classList.remove("min");
   $("#btn-panel").textContent = "▾";
+  if (r.hc) hcShowVoteBox(r, settings.question === "where");
   $("#btn-next").textContent = state.round >= ROUNDS ? "Voir le score final" : "Manche suivante";
 }
 $("#btn-next").onclick = () => { if (state.round < ROUNDS) prepareSiteWindow(); nextRound(); };

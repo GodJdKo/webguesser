@@ -22,7 +22,7 @@
         <b>Petit web</b><small>Sites indépendants, safe, façon Marginalia</small>
       </button>
       <button class="choice" data-value="hardcore">
-        <b>Hardcore</b><small>Domaines tirés au hasard et trouvés en direct. Aucun filtre.</small>
+        <b>Hardcore</b><small>Collection de sites trouvés au hasard, pas forcément indexés, classés par les joueurs. Presque aucun filtre.</small>
       </button>
     </div>
 
@@ -38,8 +38,8 @@
 
     <p id="hardcore-warning" class="warning" hidden>
       ⚠️ Mode hardcore : les sites ne sont pas filtrés. Tu peux tomber sur n'importe quoi (pages parkées, contenu adulte, arnaques).
-      L'aperçu est une capture d'écran et l'iframe est verrouillée, mais n'ouvre le site en vrai qu'à tes risques.
-      En hardcore, seule la question « Où ? » est disponible, car personne ne connaît le type du site à l'avance.
+      Les sites viennent d'une collection trouvée au hasard (DNS familial de Cloudflare et mots interdits filtrés, mais rien n'est garanti).
+      En « Quel type ? », ce sont les joueurs qui classent les sites : tes réponses servent de votes.
     </p>
 
     <button id="btn-start" class="primary">Jouer (5 manches)</button>
@@ -86,6 +86,7 @@
         <div id="result" class="result" hidden>
           <p id="result-title" class="result-title"></p>
           <p id="result-details"></p>
+          <div id="vote" class="vote" hidden></div>
           <button id="btn-next" class="primary">Manche suivante</button>
         </div>
       </div>
@@ -105,6 +106,7 @@
   <script src="js/data.js"></script>
   <script src="js/net.js"></script>
   <script src="js/proxy.js"></script>
+  <script src="js/hardcore.js"></script>
   <script src="js/game.js"></script>
 </body>
 </html>

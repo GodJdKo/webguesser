@@ -135,5 +135,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .show-ui { display: none; top: 10px; right: 10px; padding: 6px 12px; color: var(--muted); font-size: 13px; }
 body.ui-hidden .topbar, body.ui-hidden .panel { display: none; }
 body.ui-hidden .show-ui { display: block; }
+
+/* Mode hardcore : vote de catégorie et signalement après la réponse */
+.vote { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.vote .hint { margin: 6px 0; }
+.vote-cats .type { font-size: 13px; padding: 6px 8px; }
+.vote-report .small { font-size: 12px; padding: 3px 8px; margin: 2px; }
+.vote-report .small.selected { border-color: var(--bad); color: var(--bad); }
 .ext-status { color: var(--muted); font-size: 14px; }
 .ext-status a { color: var(--accent); }
