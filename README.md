@@ -25,7 +25,11 @@ Aucune installation. Le jeu est 100 % navigateur (HTML/CSS/JS, pas de build).
 
 Si le domaine n'existe plus ou si aucune capture n'arrive, le jeu prend automatiquement un autre site, sans compter de manche. Le bouton « Changer de site » fait pareil à la main.
 
-## Afficher les sites comme dans un vrai navigateur
+## Afficher les vrais sites
+
+Par défaut (sans proxy perso), chaque site s'ouvre en vrai dans une fenêtre à côté du jeu, réutilisée à chaque manche. Le jeu garde la carte, le score et une capture en aperçu. Si le navigateur bloque la fenêtre, un bouton « Ouvrir le site » apparaît. L'adresse est alors visible dans la fenêtre du site, donc il n'y a pas de pénalité pour la voir.
+
+## Mode plein écran par proxy (si un proxy perso est configuré)
 
 Beaucoup de sites interdisent d'être affichés dans une iframe (`X-Frame-Options`, CSP `frame-ancestors`).
 Le jeu contourne ça : il récupère le HTML de la page par un proxy, puis l'injecte lui-même dans une iframe plein écran

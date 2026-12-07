@@ -31,7 +31,7 @@ function syncMenu() {
     document.querySelector('[data-group="question"] [data-value="where"]').click();
   }
 }
-$("#btn-start").onclick = startGame;
+$("#btn-start").onclick = () => { prepareSiteWindow(); startGame(); };
 $("#btn-again").onclick = () => show("menu");
 
 function show(name) {
@@ -41,6 +41,10 @@ function show(name) {
 
 // ---------- Partie ----------
 function startGame() {
+  // En mode fenêtre, l'adresse est visible dans la barre de la fenêtre du site : pas de bouton ni de pénalité.
+  $("#btn-reveal-url").hidden = POPUP_MODE;
+  $("#btn-back").hidden = POPUP_MODE;
+  $("#btn-view").textContent = POPUP_MODE ? "Rouvrir le site" : "Capture";
   state = { round: 0, total: 0, history: [], used: new Set() };
   show("game");
   $("#answer-where").hidden = settings.question !== "where";
@@ -134,6 +138,12 @@ async function nextRound(reroll = false, reason = "") {
   const prefix = reason ? `Site précédent injoignable (${escapeHtml(reason)}), on en prend un autre.<br>` : "";
   setLoading(prefix + "Chargement du site…");
   r.history = [r.url];
+  if (POPUP_MODE) {
+    // Le vrai site s'ouvre dans sa fenêtre ; ici, la capture sert d'aperçu et détecte les sites morts.
+    openSite(r.url);
+    setView("shot", true);
+    return;
+  }
   try {
     await showPageInFrame($("#frame"), r.url);
     if (!isCurrent()) return;
@@ -160,7 +170,7 @@ function setView(view, skipOnFail = false) {
   if (!r?.url) return;
   r.view = view;
   const img = $("#shot"), frame = $("#frame");
-  $("#btn-view").textContent = view === "live" ? "Capture" : "Site en direct";
+  if (!POPUP_MODE) $("#btn-view").textContent = view === "live" ? "Capture" : "Site en direct";
   if (view === "live") {
     img.hidden = true;
     frame.hidden = false;
@@ -190,6 +200,7 @@ function setView(view, skipOnFail = false) {
 $("#btn-view").onclick = () => {
   const r = state?.current;
   if (!r?.url) return;
+  if (POPUP_MODE) { siteWin = null; openSite(r.url, true); return; }
   if (r.view === "live") setView("shot");
   else if ($("#frame").srcdoc || r.direct) setView("live");
   else loadInFrame(r.url, false);
@@ -226,7 +237,50 @@ $("#btn-back").onclick = () => {
   loadInFrame(r.history[r.history.length - 1], false);
 };
 
-$("#btn-quit").onclick = () => { roundId++; show("menu"); };
+$("#btn-quit").onclick = () => { roundId++; closeSiteWindow(); show("menu"); };
+
+// ---------- Fenêtre du site (mode sans proxy) ----------
+// Le vrai site s'ouvre dans une fenêtre à part, réutilisée à chaque manche. Les navigateurs n'autorisent
+// l'ouverture d'une fenêtre que juste après un clic : on l'ouvre donc vide au moment du clic (Jouer,
+// Manche suivante, Changer de site), puis on y charge le site quand il est choisi.
+const POPUP_MODE = !OWN_PROXY;
+const SITE_WIN_NAME = "webguesser-site";
+let siteWin = null;
+
+function siteWindowFeatures() {
+  const w = Math.round(screen.availWidth * 0.62), h = screen.availHeight;
+  return `popup=yes,width=${w},height=${h},left=0,top=0`;
+}
+function prepareSiteWindow() {
+  if (!POPUP_MODE) return;
+  if (siteWin && !siteWin.closed) {
+    try { siteWin.location.replace("about:blank"); } catch (e) { /* on chargera le site directement */ }
+    return;
+  }
+  siteWin = window.open("about:blank", SITE_WIN_NAME, siteWindowFeatures());
+  if (siteWin) {
+    try {
+      siteWin.opener = null;   // le site ne pourra pas toucher à la page du jeu
+      siteWin.document.title = "WebGuesser";
+      siteWin.document.body.style.cssText = "background:#0f1115;color:#9097a6;font:16px system-ui;display:flex;align-items:center;justify-content:center;height:100vh;margin:0";
+      siteWin.document.body.textContent = "WebGuesser : chargement du site…";
+    } catch (e) { /* rien */ }
+  }
+}
+function openSite(url, fromClick = false) {
+  if (siteWin && !siteWin.closed) {
+    try { siteWin.location.href = url; siteWin.focus?.(); hidePopupHint(); return; } catch (e) { /* rouvrir */ }
+  }
+  if (fromClick) {
+    siteWin = window.open(url, SITE_WIN_NAME, siteWindowFeatures());
+    if (siteWin) { try { siteWin.opener = null; } catch (e) {} hidePopupHint(); return; }
+  }
+  showPopupHint();
+}
+function showPopupHint() { $("#popup-hint").hidden = false; }
+function hidePopupHint() { $("#popup-hint").hidden = true; }
+function closeSiteWindow() { try { siteWin && !siteWin.closed && siteWin.close(); } catch (e) {} siteWin = null; }
+$("#btn-open-site").onclick = () => { const r = state?.current; if (r?.url) { siteWin = null; openSite(r.url, true); } };
 $("#btn-panel").onclick = () => {
   $("#panel").classList.toggle("min");
   $("#btn-panel").textContent = $("#panel").classList.contains("min") ? "▴" : "▾";
@@ -248,10 +302,11 @@ function resetRoundUI() {
   frame.removeAttribute("src");
   frame.removeAttribute("srcdoc");
   $("#btn-back").disabled = true;
-  $("#btn-view").textContent = "Capture";
+  $("#btn-view").textContent = POPUP_MODE ? "Rouvrir le site" : "Capture";
+  hidePopupHint();
   $("#panel").classList.remove("open");
-  $("#site-url").textContent = "🔒 adresse cachée";
-  $("#btn-reveal-url").hidden = false;
+  $("#site-url").textContent = POPUP_MODE ? "Le site s'ouvre dans une fenêtre à part" : "🔒 adresse cachée";
+  $("#btn-reveal-url").hidden = POPUP_MODE;
   $("#btn-skip").hidden = false;
   $("#btn-guess").disabled = true;
   $("#btn-guess").hidden = false;
@@ -270,7 +325,7 @@ function setLoading(html) {
   el.hidden = false;
 }
 
-$("#btn-skip").onclick = () => { if (state?.current && $("#result").hidden) skipSite("changé à la main"); };
+$("#btn-skip").onclick = () => { if (state?.current && $("#result").hidden) { prepareSiteWindow(); skipSite("changé à la main"); } };
 
 $("#btn-reveal-url").onclick = () => {
   const r = state.current;
@@ -402,10 +457,11 @@ function finishRound(r, points, title, details) {
   $("#btn-panel").textContent = "▾";
   $("#btn-next").textContent = state.round >= ROUNDS ? "Voir le score final" : "Manche suivante";
 }
-$("#btn-next").onclick = () => nextRound();
+$("#btn-next").onclick = () => { if (state.round < ROUNDS) prepareSiteWindow(); nextRound(); };
 
 function endGame() {
   roundId++;
+  closeSiteWindow();
   show("end");
   $("#end-score").textContent = `${state.total.toLocaleString("fr-FR")} / ${(ROUNDS * MAX_POINTS).toLocaleString("fr-FR")} pts`;
   $("#end-list").innerHTML = state.history.map(h =>
