@@ -237,7 +237,7 @@ $("#btn-back").onclick = () => {
   loadInFrame(r.history[r.history.length - 1], false);
 };
 
-$("#btn-quit").onclick = () => { roundId++; closeSiteWindow(); show("menu"); };
+$("#btn-quit").onclick = () => { roundId++; closeSiteWindow(); toggleUi(false); show("menu"); };
 
 // ---------- Fenêtre du site (mode sans proxy) ----------
 // Le vrai site s'ouvre dans une fenêtre à part, réutilisée à chaque manche. Les navigateurs n'autorisent
@@ -253,14 +253,15 @@ function siteWindowFeatures() {
 }
 function prepareSiteWindow() {
   if (!POPUP_MODE) return;
-  if (siteWin && !siteWin.closed) {
-    try { siteWin.location.replace("about:blank"); } catch (e) { /* on chargera le site directement */ }
-    return;
-  }
-  siteWin = window.open("about:blank", SITE_WIN_NAME, siteWindowFeatures());
-  if (siteWin) {
+  // Si on a perdu le lien avec la fenêtre (certains sites coupent ce lien avec l'en-tête
+  // Cross-Origin-Opener-Policy), on essaie de la retrouver par son nom. Une URL vide ne recharge rien.
+  const fresh = !siteWin || siteWin.closed;
+  if (fresh) siteWin = window.open("", SITE_WIN_NAME, siteWindowFeatures());
+  if (!siteWin) return;
+  try { siteWin.location.replace("about:blank"); } catch (e) { /* on chargera le site directement */ }
+  try { siteWin.opener = null; } catch (e) { /* fenêtre d'un autre site : déjà sans lien */ }
+  if (fresh) {
     try {
-      siteWin.opener = null;   // le site ne pourra pas toucher à la page du jeu
       siteWin.document.title = "WebGuesser";
       siteWin.document.body.style.cssText = "background:#0f1115;color:#9097a6;font:16px system-ui;display:flex;align-items:center;justify-content:center;height:100vh;margin:0";
       siteWin.document.body.textContent = "WebGuesser : chargement du site…";
@@ -280,6 +281,20 @@ function openSite(url, fromClick = false) {
 function showPopupHint() { $("#popup-hint").hidden = false; }
 function hidePopupHint() { $("#popup-hint").hidden = true; }
 function closeSiteWindow() { try { siteWin && !siteWin.closed && siteWin.close(); } catch (e) {} siteWin = null; }
+// Masquer / afficher l'interface (bouton ou touche H).
+function toggleUi(force) {
+  const hide = force ?? !document.body.classList.contains("ui-hidden");
+  document.body.classList.toggle("ui-hidden", hide);
+  if (map && !hide) setTimeout(() => map.invalidateSize(), 50);
+}
+$("#btn-hide-ui").onclick = () => toggleUi(true);
+$("#btn-show-ui").onclick = () => toggleUi(false);
+document.addEventListener("keydown", e => {
+  if ($("#screen-game").hidden || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target.closest && e.target.closest("input, textarea")) return;
+  if (e.key === "h" || e.key === "H") toggleUi();
+});
+
 $("#btn-open-site").onclick = () => { const r = state?.current; if (r?.url) { siteWin = null; openSite(r.url, true); } };
 $("#btn-panel").onclick = () => {
   $("#panel").classList.toggle("min");
