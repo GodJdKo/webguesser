@@ -36,7 +36,7 @@ BAD_WORDS = re.compile(r"porn|xxx|sex|nude|escort|cam(girl|s\b)|casino|betting|v
 PARKED = re.compile(
     r"domain (name )?(is |may be )?for sale|buy this domain|this domain (is|has been) (parked|registered)|"
     r"parked (free|domain)|domain parking|sedo|dan\.com|afternic|hugedomains|bodis|parkingcrew|above\.com|"
-    r"undeveloped\.com|domainmarket|is available for purchase|ce nom de domaine est à vendre|domain steht zum verkauf",
+    r"undeveloped\.com|domainmarket|may be for sale|domain for sale|4l\.com|is available for purchase|ce nom de domaine est à vendre|domain steht zum verkauf",
     re.I)
 DEFAULT_PAGE = re.compile(
     r"apache2 \w+ default page|welcome to nginx|it works!|iis windows server|default web site page|"
@@ -135,7 +135,7 @@ def check(domain):
         return {"drop": "mots"}
     final_host = urllib.parse.urlparse(page["url"]).hostname or domain
     hint = ""
-    if PARKED.search(text[:60000]) or PARKED.search(final_host): hint = "parked"
+    if PARKED.search(text[:60000]) or PARKED.search(title) or PARKED.search(final_host): hint = "parked"
     elif DEFAULT_PAGE.search(title) or len(visible) < 80: hint = "defaut"
     return {"d": domain, "u": page["url"], "ip": ip, "title": title, "iframe": page["iframe"], "hint": hint,
             "final_host": final_host}
