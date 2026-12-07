@@ -85,7 +85,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background: rgba(15,17,21,.85); color: var(--muted); font-size: 13px;
 }
 .hint { margin: 0 0 10px; color: var(--muted); }
-#map { height: 360px; border-radius: 8px; }
+#map { height: 360px; border-radius: 8px; background: #a9c6dd; cursor: crosshair; }
 .types { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .type {
   padding: 10px; border-radius: 8px; text-align: left;

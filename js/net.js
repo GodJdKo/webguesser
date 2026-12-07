@@ -93,7 +93,7 @@ function loadScreenshot(img, url, onStatus, isCurrent) {
     img.onload = () => {
       if (!isCurrent()) return;
       if (img.naturalWidth === SHOT_W) { onStatus("ok"); return; }
-      if (tries >= 10) { onStatus("timeout"); return; }
+      if (tries >= 8) { onStatus("timeout"); return; }
       onStatus("waiting", tries);
       setTimeout(attempt, 3000);
     };

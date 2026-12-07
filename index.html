@@ -59,6 +59,7 @@
             <button class="tab" data-view="frame">Site en direct</button>
           </div>
           <span id="site-url" class="url">🔒 adresse cachée</span>
+          <button id="btn-skip" class="small" title="Le site ne marche pas ? On en prend un autre, sans perdre la manche">Changer de site</button>
           <button id="btn-reveal-url" class="small" title="Montre l'adresse, mais divise les points de la manche par deux">Voir l'adresse (-50 %)</button>
         </div>
         <div class="viewer-body">
@@ -98,6 +99,7 @@
   </section>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
   <script src="js/data.js"></script>
   <script src="js/net.js"></script>
   <script src="js/game.js"></script>

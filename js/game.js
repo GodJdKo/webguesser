@@ -55,9 +55,27 @@ function updateHud() {
   $("#hud-score").innerHTML = `Score <b>${state.total}</b>`;
 }
 
-async function nextRound() {
-  if (state.round >= ROUNDS) return endGame();
-  state.round++;
+const MAX_SKIPS = 6;   // sites cassés remplacés d'affilée avant d'abandonner
+
+// Remplace le site de la manche en cours par un autre, sans compter de manche.
+function skipSite(reason) {
+  const r = state.current;
+  if (r?.url) state.used.add(r.url);
+  state.skips = (state.skips || 0) + 1;
+  if (state.skips > MAX_SKIPS) {
+    roundId++;
+    setLoading(`Trop de sites injoignables d'affilée (${escapeHtml(reason)}).<br><button class="small" onclick="state.skips=0;skipSite('nouvel essai')">Réessayer</button>`);
+    return;
+  }
+  nextRound(true, reason);
+}
+
+async function nextRound(reroll = false, reason = "") {
+  if (!reroll) {
+    if (state.round >= ROUNDS) return endGame();
+    state.round++;
+    state.skips = 0;
+  }
   const id = ++roundId;
   const isCurrent = () => id === roundId;
   updateHud();
@@ -93,6 +111,12 @@ async function nextRound() {
       r.description = site.description || "";
       r.iframeOK = site.iframeOK ?? null;
       r.truth = site.truth ? Promise.resolve(site.truth) : locateSite(site.url, site.fallback);
+      // Le domaine existe-t-il encore ? Sinon, on change de site tout de suite.
+      setLoading("Vérification du site…");
+      let ip;
+      try { ip = await resolveA(hostnameOf(r.url)); } catch (e) { ip = "dns-injoignable"; }
+      if (!isCurrent()) return;
+      if (!ip) return skipSite("domaine introuvable");
     }
     r.truth.catch(() => {});
     if (r.guess != null) $("#btn-guess").disabled = false;  // évite une alerte "promesse non gérée" ; l'erreur est traitée à la validation
@@ -104,12 +128,16 @@ async function nextRound() {
 
   // Affichage du site. Si on sait que le site accepte l'iframe, on l'affiche directement.
   if (r.iframeOK === true) selectView("frame");
-  setLoading("Capture d'écran en cours… (la première fois, ça peut prendre 10 à 30 secondes)");
+  setLoading((reason ? `Site précédent injoignable (${escapeHtml(reason)}), on en prend un autre.<br>` : "") +
+             "Capture d'écran en cours… (la première fois, ça peut prendre 10 à 30 secondes)");
   const img = $("#shot");
   loadScreenshot(img, r.url, (status, n) => {
     if (status === "ok") { $("#loading").hidden = true; if (currentView() === "shot") img.hidden = false; }
-    else if (status === "waiting") setLoading(`Capture d'écran en cours… (essai ${n + 1}/10)`);
-    else setLoading("La capture n'a pas pu être générée. Essaie l'onglet « Site en direct » ou révèle l'adresse.");
+    else if (status === "waiting") setLoading(`Capture d'écran en cours… (essai ${n + 1}/8)`);
+    // Pas de capture : le site ne répond sans doute pas. Si l'iframe est affichée (site réputé
+    // fonctionnel), on la laisse ; sinon on passe au site suivant.
+    else if (currentView() === "frame" && r.iframeOK === true) $("#loading").hidden = true;
+    else skipSite("le site ne répond pas");
   }, isCurrent);
 }
 
@@ -130,6 +158,7 @@ function resetRoundUI() {
   selectView("shot");
   $("#site-url").textContent = "🔒 adresse cachée";
   $("#btn-reveal-url").hidden = false;
+  $("#btn-skip").hidden = false;
   $("#btn-guess").disabled = true;
   $("#btn-guess").hidden = false;
   $("#result").hidden = true;
@@ -175,6 +204,8 @@ function selectView(view) {
   }
 }
 
+$("#btn-skip").onclick = () => { if (state?.current && $("#result").hidden) skipSite("changé à la main"); };
+
 $("#btn-reveal-url").onclick = () => {
   const r = state.current;
   if (!r?.url) return;
@@ -193,12 +224,21 @@ function escapeHtml(s) {
 // ---------- Réponse : carte ----------
 function initMap() {
   if (!map) {
-    map = L.map("map", { worldCopyJump: true, minZoom: 1 }).setView([25, 10], 2);
-    // Fond de carte sans noms de pays ni de villes, pour ne pas trop aider.
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png", {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-      subdomains: "abcd", maxZoom: 10,
-    }).addTo(map);
+    map = L.map("map", { worldCopyJump: true, minZoom: 1, maxZoom: 7, maxBounds: [[-85, -400], [85, 400]] }).setView([25, 10], 2);
+    // Carte 100 % ouverte et sans clé : frontières Natural Earth (via world-atlas), servies par le dépôt lui-même.
+    // Pas de noms de pays ni de villes, pour ne pas trop aider.
+    fetch("vendor/countries-50m.json").then(r => r.json()).then(topo => {
+      L.geoJSON(topojson.feature(topo, topo.objects.countries), {
+        style: { color: "#7a8396", weight: 0.6, fillColor: "#e9e4d8", fillOpacity: 1 },
+        interactive: false,
+      }).addTo(map);
+    }).catch(() => {
+      // Repli : tuiles OpenStreetMap standard (avec noms).
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 8,
+      }).addTo(map);
+    });
+    map.attributionControl.addAttribution('Frontières : <a href="https://www.naturalearthdata.com/">Natural Earth</a>');
     map.on("click", e => {
       if (!$("#result").hidden) return;
       const ll = e.latlng.wrap();
@@ -289,6 +329,7 @@ function finishRound(r, points, title, details) {
   $("#result-title").textContent = `${title} · +${points} pts`;
   $("#result-details").innerHTML = details + `<br><small>Source : ${escapeHtml(r.source)}</small>`;
   $("#btn-guess").hidden = true;
+  $("#btn-skip").hidden = true;
   $("#result").hidden = false;
   $("#btn-next").textContent = state.round >= ROUNDS ? "Voir le score final" : "Manche suivante";
 }

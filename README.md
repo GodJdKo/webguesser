@@ -21,6 +21,10 @@ Aucune installation. Le jeu est 100 % navigateur (HTML/CSS/JS, pas de build).
    - « Type ? » : 5000 si c'est juste, 0 sinon.
    - Révéler l'adresse du site divise les points de la manche par deux.
 
+## Sites cassés
+
+Si le domaine n'existe plus ou si aucune capture n'arrive, le jeu prend automatiquement un autre site, sans compter de manche. Le bouton « Changer de site » fait pareil à la main.
+
 ## Le problème des iframes, et la solution choisie
 
 Beaucoup de sites interdisent d'être affichés dans une iframe (`X-Frame-Options`, CSP), et les sites en `http://` sont bloqués dans une page `https://`.
@@ -39,6 +43,8 @@ En direct, dans le navigateur : DNS-over-HTTPS (Google, puis Cloudflare) pour ob
 - `js/data.js` : types de sites, liste du petit web, mots pour le mode hardcore
 - `js/net.js` : DNS, géolocalisation, captures d'écran, Marginalia, générateur de domaines
 - `js/game.js` : déroulé des manches, carte (Leaflet), score
+- `data/sites.json` : jeu de données de 145 sites étiquetés
+- `vendor/` : frontières des pays (Natural Earth via world-atlas) et topojson-client, licences ISC. La carte n'a besoin d'aucune clé d'API.
 
 ## Limites connues du prototype
 
