@@ -1,11 +1,23 @@
-# Proxy perso (optionnel, recommandé)
+# Proxy perso (nécessaire pour afficher les vrais sites dans le jeu)
 
-Le jeu affiche les sites en récupérant leur HTML par un proxy. Par défaut il utilise des proxys publics gratuits,
-qui peuvent être lents ou limités. Ton propre proxy, gratuit, est plus fiable.
+Le jeu affiche les sites en récupérant leur HTML par un proxy. Les proxys publics gratuits ne marchent plus
+(testé le 7 décembre 2026 : bloqués ou payants), donc il faut le tien. C'est gratuit (100 000 requêtes par jour).
 
-1. Crée un compte gratuit sur https://dash.cloudflare.com, puis va dans **Workers & Pages > Create > Create Worker**.
-2. Nomme-le `webguesser-proxy`, clique sur **Deploy**, puis **Edit code**.
-3. Remplace tout le code par le contenu de `worker.js`, puis **Deploy**.
-4. Copie l'adresse du worker (par exemple `https://webguesser-proxy.ton-nom.workers.dev`).
-5. Dans `js/proxy.js`, mets : `const OWN_PROXY = "https://webguesser-proxy.ton-nom.workers.dev/?url=";`
-   (ou envoie l'adresse à Claude, qui fera la modification).
+## Le plus simple : bouton de déploiement
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/GodJdKo/webguesser/tree/main/proxy)
+
+Connecte-toi (ou crée un compte Cloudflare gratuit), valide, et note l'adresse du worker
+(par exemple `https://webguesser-proxy.ton-nom.workers.dev`).
+
+## À la main
+
+1. https://dash.cloudflare.com > **Workers & Pages > Create > Create Worker**, nomme-le `webguesser-proxy`, **Deploy**.
+2. **Edit code**, remplace tout par le contenu de `worker.js`, **Deploy**.
+
+## Ensuite
+
+Envoie l'adresse du worker à Claude, ou mets dans `js/proxy.js` :
+`const OWN_PROXY = "https://webguesser-proxy.ton-nom.workers.dev/?url=";`
+
+Le worker n'accepte que les requêtes venant du jeu (liste `ALLOWED_ORIGINS` dans `worker.js`).

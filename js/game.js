@@ -56,7 +56,8 @@ function updateHud() {
   $("#hud-score").innerHTML = `Score <b>${state.total}</b>`;
 }
 
-const MAX_SKIPS = 6;   // sites cassés remplacés d'affilée avant d'abandonner
+const MAX_SKIPS = 6;
+const USE_MARGINALIA = false;   // sites cassés remplacés d'affilée avant d'abandonner
 
 // Remplace le site de la manche en cours par un autre, sans compter de manche.
 function skipSite(reason) {
@@ -96,7 +97,8 @@ async function nextRound(reroll = false, reason = "") {
       r.truth = geolocateIP(found.ip).then(g => ({ ...g, ip: found.ip, live: true, cdn: CDN_HINTS.test(g.org || "") }));
     } else {
       let site = null;
-      if (settings.question === "where" && Math.random() < 0.5) {
+      // Marginalia : l'API publique ne répond plus (testé le 7 décembre 2026), désactivée pour l'instant.
+      if (settings.question === "where" && USE_MARGINALIA && Math.random() < 0.5) {
         setLoading("Tirage d'un site du petit web…");
         const m = await marginaliaRandomSite();
         if (!isCurrent()) return;
