@@ -1,0 +1,39 @@
+# Construit / agrandit la collection hardcore (data/hardcore.json).
+# - à la main : onglet Actions > "Collection hardcore" > Run workflow (une fois sur main)
+# - automatiquement : chaque lundi, et quand collection/ change sur une branche claude/*
+name: Collection hardcore
+on:
+  workflow_dispatch:
+    inputs:
+      new:
+        description: "Sites à ajouter"
+        default: "1500"
+  schedule:
+    - cron: "17 3 * * 1"
+  push:
+    branches: ["claude/**"]
+    paths: ["collection/**", ".github/workflows/collection.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: collection-${{ github.ref }}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Construire
+        run: python collection/build.py --new "${{ github.event.inputs.new || '1500' }}" --minutes 25
+      - name: Enregistrer
+        run: |
+          git config user.name "webguesser-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hardcore.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Collection hardcore : $(python -c "import json;print(json.load(open('data/hardcore.json'))['count'])") sites"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
