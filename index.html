@@ -8,12 +8,8 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <header id="header">
     <h1>Web<span>Guesser</span></h1>
-    <div id="hud" hidden>
-      <span id="hud-round"></span>
-      <span id="hud-score"></span>
-    </div>
   </header>
 
   <!-- Écran d'accueil -->
@@ -49,38 +45,35 @@
     <button id="btn-start" class="primary">Jouer (5 manches)</button>
   </section>
 
-  <!-- Écran de jeu -->
-  <section id="screen-game" class="screen" hidden>
-    <div class="layout">
-      <div class="viewer">
-        <div class="viewer-bar">
-          <div class="tabs">
-            <button class="tab selected" data-view="shot">Capture</button>
-            <button class="tab" data-view="frame">Site en direct</button>
-          </div>
-          <span id="site-url" class="url">🔒 adresse cachée</span>
-          <button id="btn-skip" class="small" title="Le site ne marche pas ? On en prend un autre, sans perdre la manche">Changer de site</button>
-          <button id="btn-reveal-url" class="small" title="Montre l'adresse, mais divise les points de la manche par deux">Voir l'adresse (-50 %)</button>
-        </div>
-        <div class="viewer-body">
-          <div id="loading" class="loading">Chargement…</div>
-          <img id="shot" alt="Capture d'écran du site" hidden>
-          <iframe id="frame" hidden referrerpolicy="no-referrer"></iframe>
-          <p id="frame-note" class="note" hidden>Page blanche ? Beaucoup de sites interdisent l'affichage dans une iframe. Utilise la capture.</p>
-        </div>
+  <!-- Écran de jeu : le site occupe tout l'écran, l'interface flotte par-dessus -->
+  <section id="screen-game" class="game" hidden>
+    <div class="stage">
+      <iframe id="frame" referrerpolicy="no-referrer" title="Site à deviner"></iframe>
+      <img id="shot" alt="Capture d'écran du site" hidden>
+      <div id="loading" class="loading">Chargement…</div>
+    </div>
+
+    <div class="topbar float">
+      <span class="logo">Web<span>Guesser</span></span>
+      <span id="hud-round" class="hud"></span>
+      <span id="hud-score" class="hud"></span>
+      <button id="btn-back" class="icon" title="Page précédente" disabled>←</button>
+      <span id="site-url" class="url">🔒 adresse cachée</span>
+      <button id="btn-view" class="small" title="Basculer entre le site en direct et une capture d'écran">Capture</button>
+      <button id="btn-skip" class="small" title="Le site ne marche pas ? On en prend un autre, sans perdre la manche">Changer de site</button>
+      <button id="btn-reveal-url" class="small" title="Montre l'adresse, mais divise les points de la manche par deux">Adresse (-50 %)</button>
+      <button id="btn-quit" class="icon" title="Quitter la partie">✕</button>
+    </div>
+
+    <div id="panel" class="panel float">
+      <div class="panel-head">
+        <span id="panel-title" class="hint"></span>
+        <button id="btn-panel" class="icon" title="Réduire / agrandir">▾</button>
       </div>
-
-      <div class="answer">
-        <div id="answer-where" hidden>
-          <p class="hint">Clique là où tu penses que le serveur se trouve.</p>
-          <div id="map"></div>
-        </div>
-        <div id="answer-what" hidden>
-          <p class="hint">Quel genre de site est-ce ?</p>
-          <div id="types" class="types"></div>
-        </div>
+      <div class="panel-body">
+        <div id="answer-where" hidden><div id="map"></div></div>
+        <div id="answer-what" hidden><div id="types" class="types"></div></div>
         <button id="btn-guess" class="primary" disabled>Valider</button>
-
         <div id="result" class="result" hidden>
           <p id="result-title" class="result-title"></p>
           <p id="result-details"></p>
@@ -102,6 +95,7 @@
   <script src="vendor/topojson-client.min.js"></script>
   <script src="js/data.js"></script>
   <script src="js/net.js"></script>
+  <script src="js/proxy.js"></script>
   <script src="js/game.js"></script>
 </body>
 </html>

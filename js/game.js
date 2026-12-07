@@ -36,7 +36,7 @@ $("#btn-again").onclick = () => show("menu");
 
 function show(name) {
   ["menu", "game", "end"].forEach(s => $("#screen-" + s).hidden = s !== name);
-  $("#hud").hidden = name !== "game";
+  $("#header").hidden = name === "game";
 }
 
 // ---------- Partie ----------
@@ -45,6 +45,7 @@ function startGame() {
   show("game");
   $("#answer-where").hidden = settings.question !== "where";
   $("#answer-what").hidden = settings.question !== "what";
+  $("#panel-title").textContent = settings.question === "where" ? "Où est hébergé ce site ? Clique sur la carte." : "Quel type de site est-ce ?";
   if (settings.question === "where") initMap();
   if (settings.question === "what") buildTypeButtons();
   nextRound();
@@ -126,20 +127,109 @@ async function nextRound(reroll = false, reason = "") {
     return;
   }
 
-  // Affichage du site. Si on sait que le site accepte l'iframe, on l'affiche directement.
-  if (r.iframeOK === true) selectView("frame");
-  setLoading((reason ? `Site précédent injoignable (${escapeHtml(reason)}), on en prend un autre.<br>` : "") +
-             "Capture d'écran en cours… (la première fois, ça peut prendre 10 à 30 secondes)");
-  const img = $("#shot");
-  loadScreenshot(img, r.url, (status, n) => {
-    if (status === "ok") { $("#loading").hidden = true; if (currentView() === "shot") img.hidden = false; }
-    else if (status === "waiting") setLoading(`Capture d'écran en cours… (essai ${n + 1}/8)`);
-    // Pas de capture : le site ne répond sans doute pas. Si l'iframe est affichée (site réputé
-    // fonctionnel), on la laisse ; sinon on passe au site suivant.
-    else if (currentView() === "frame" && r.iframeOK === true) $("#loading").hidden = true;
-    else skipSite("le site ne répond pas");
-  }, isCurrent);
+  // Affichage : le vrai site, en plein écran, récupéré par un proxy (contourne le blocage des iframes).
+  // Si aucun proxy ne répond : iframe directe quand on sait que le site l'accepte, sinon capture d'écran.
+  const prefix = reason ? `Site précédent injoignable (${escapeHtml(reason)}), on en prend un autre.<br>` : "";
+  setLoading(prefix + "Chargement du site…");
+  r.history = [r.url];
+  try {
+    await showPageInFrame($("#frame"), r.url);
+    if (!isCurrent()) return;
+    setView("live");
+  } catch (e) {
+    if (!isCurrent()) return;
+    if (e instanceof SiteError) return skipSite(e.message);
+    if (r.iframeOK === true) {
+      const frame = $("#frame");
+      frame.removeAttribute("srcdoc");
+      frame.setAttribute("sandbox", "allow-scripts allow-same-origin");
+      frame.src = r.url;
+      r.direct = true;
+      setView("live");
+    } else {
+      setView("shot", true);
+    }
+  }
 }
+
+// ---------- Visionneuse : site en direct ou capture ----------
+function setView(view, skipOnFail = false) {
+  const r = state?.current;
+  if (!r?.url) return;
+  r.view = view;
+  const img = $("#shot"), frame = $("#frame");
+  $("#btn-view").textContent = view === "live" ? "Capture" : "Site en direct";
+  if (view === "live") {
+    img.hidden = true;
+    frame.hidden = false;
+    $("#loading").hidden = true;
+    return;
+  }
+  frame.hidden = true;
+  if (r.shotReady) { img.hidden = false; $("#loading").hidden = true; return; }
+  setLoading("Capture d'écran en cours… (la première fois, ça peut prendre 10 à 30 secondes)");
+  if (r.shotStarted) return;
+  r.shotStarted = true;
+  const id = roundId;
+  loadScreenshot(img, r.url, (status, n) => {
+    if (status === "ok") {
+      r.shotReady = true;
+      if (r.view === "shot") { img.hidden = false; $("#loading").hidden = true; }
+    } else if (status === "waiting") {
+      if (r.view === "shot") setLoading(`Capture d'écran en cours… (essai ${n + 1}/8)`);
+    } else if (skipOnFail) {
+      skipSite("le site ne répond pas");
+    } else if (r.view === "shot") {
+      setLoading("La capture n'a pas pu être générée.");
+    }
+  }, () => id === roundId);
+}
+
+$("#btn-view").onclick = () => {
+  const r = state?.current;
+  if (!r?.url) return;
+  if (r.view === "live") setView("shot");
+  else if ($("#frame").srcdoc || r.direct) setView("live");
+  else loadInFrame(r.url, false);
+};
+
+// Navigation dans le site : les clics sur les liens arrivent ici depuis l'iframe.
+window.addEventListener("message", e => {
+  if (e.source !== $("#frame").contentWindow || !e.data || e.data.wg !== "nav") return;
+  const href = String(e.data.href || "");
+  if (!/^https?:\/\//i.test(href)) return;
+  loadInFrame(href, true);
+});
+async function loadInFrame(url, push) {
+  const r = state?.current;
+  if (!r?.url) return;
+  const id = roundId;
+  setLoading("Chargement de la page…");
+  try {
+    await showPageInFrame($("#frame"), url);
+    if (id !== roundId) return;
+    if (push) r.history.push(url);
+    $("#btn-back").disabled = r.history.length < 2;
+    setView("live");
+  } catch (e) {
+    if (id !== roundId) return;
+    setLoading(`Cette page n'a pas pu être chargée (${escapeHtml(e.message)}).<br><button class="small" onclick="setView('live')">Revenir</button>`);
+  }
+}
+$("#btn-back").onclick = () => {
+  const r = state?.current;
+  if (!r || r.history.length < 2) return;
+  r.history.pop();
+  $("#btn-back").disabled = r.history.length < 2;
+  loadInFrame(r.history[r.history.length - 1], false);
+};
+
+$("#btn-quit").onclick = () => { roundId++; show("menu"); };
+$("#btn-panel").onclick = () => {
+  $("#panel").classList.toggle("min");
+  $("#btn-panel").textContent = $("#panel").classList.contains("min") ? "▴" : "▾";
+};
+$("#panel").addEventListener("transitionend", () => map && map.invalidateSize());
 
 function pickSafeSite(needMap) {
   const base = needMap ? SITES.filter(s => s.mapOK) : SITES;
@@ -154,8 +244,10 @@ function resetRoundUI() {
   const frame = $("#frame");
   frame.hidden = true;
   frame.removeAttribute("src");
-  $("#frame-note").hidden = true;
-  selectView("shot");
+  frame.removeAttribute("srcdoc");
+  $("#btn-back").disabled = true;
+  $("#btn-view").textContent = "Capture";
+  $("#panel").classList.remove("open");
   $("#site-url").textContent = "🔒 adresse cachée";
   $("#btn-reveal-url").hidden = false;
   $("#btn-skip").hidden = false;
@@ -174,34 +266,6 @@ function setLoading(html) {
   const el = $("#loading");
   el.innerHTML = html;
   el.hidden = false;
-}
-
-// ---------- Visionneuse : capture ou iframe ----------
-document.querySelector(".tabs").addEventListener("click", e => {
-  const tab = e.target.closest(".tab");
-  if (tab) selectView(tab.dataset.view);
-});
-function currentView() { return document.querySelector(".tab.selected").dataset.view; }
-function selectView(view) {
-  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("selected", t.dataset.view === view));
-  const r = state?.current;
-  const img = $("#shot"), frame = $("#frame");
-  if (view === "frame" && r?.url) {
-    if (!frame.getAttribute("src")) {
-      // En hardcore : aucune permission (pas de scripts, pas de formulaires, pas de pop-ups).
-      frame.setAttribute("sandbox", settings.source === "hardcore" ? "" : "allow-scripts allow-same-origin allow-forms");
-      frame.src = r.url;
-    }
-    img.hidden = true;
-    frame.hidden = false;
-    $("#frame-note").hidden = false;
-    $("#loading").hidden = true;
-  } else {
-    frame.hidden = true;
-    $("#frame-note").hidden = true;
-    if (img.complete && img.naturalWidth === SHOT_W) img.hidden = false;
-    else if (r?.url) $("#loading").hidden = false;
-  }
 }
 
 $("#btn-skip").onclick = () => { if (state?.current && $("#result").hidden) skipSite("changé à la main"); };
@@ -331,6 +395,9 @@ function finishRound(r, points, title, details) {
   $("#btn-guess").hidden = true;
   $("#btn-skip").hidden = true;
   $("#result").hidden = false;
+  $("#panel").classList.add("open");
+  $("#panel").classList.remove("min");
+  $("#btn-panel").textContent = "▾";
   $("#btn-next").textContent = state.round >= ROUNDS ? "Voir le score final" : "Manche suivante";
 }
 $("#btn-next").onclick = () => nextRound();
