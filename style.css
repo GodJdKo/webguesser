@@ -1,0 +1,112 @@
+:root {
+  --bg: #0f1115;
+  --panel: #181b22;
+  --line: #2a2f3a;
+  --text: #e8e8ea;
+  --muted: #9097a6;
+  --accent: #5ad19a;
+  --bad: #ef6b6b;
+  --warn: #f2c14e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 20px; border-bottom: 1px solid var(--line);
+}
+h1 { margin: 0; font-size: 22px; letter-spacing: .5px; }
+h1 span { color: var(--accent); }
+#hud { display: flex; gap: 20px; color: var(--muted); }
+#hud span b { color: var(--text); }
+h2 { font-size: 16px; margin: 24px 0 10px; color: var(--muted); font-weight: 600; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.screen { padding: 20px; }
+#screen-menu, #screen-end { max-width: 720px; margin: 0 auto; }
+.intro { font-size: 17px; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.choice {
+  text-align: left; padding: 14px; border-radius: 10px;
+  background: var(--panel); border: 2px solid var(--line);
+}
+.choice b { display: block; font-size: 16px; }
+.choice small { color: var(--muted); }
+.choice.selected { border-color: var(--accent); }
+.choice:disabled { opacity: .35; cursor: not-allowed; }
+.primary {
+  margin-top: 20px; padding: 12px 22px; border: 0; border-radius: 10px;
+  background: var(--accent); color: #0b1a12; font-weight: 700; font-size: 16px;
+}
+.primary:disabled { opacity: .4; cursor: not-allowed; }
+.small {
+  padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line);
+  background: transparent; font-size: 13px; color: var(--muted);
+}
+.warning {
+  margin-top: 16px; padding: 12px; border-radius: 8px;
+  background: #2b2412; border: 1px solid var(--warn); color: #f5e3b3;
+}
+
+/* Jeu */
+.layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; height: calc(100vh - 100px); }
+.viewer, .answer {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.answer { padding: 14px; overflow: auto; }
+.viewer-bar {
+  display: flex; align-items: center; gap: 10px; padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.tabs { display: flex; gap: 4px; }
+.tab {
+  padding: 5px 12px; border-radius: 6px; border: 0; background: transparent; color: var(--muted);
+}
+.tab.selected { background: var(--line); color: var(--text); }
+.url {
+  flex: 1; padding: 4px 10px; border-radius: 6px; background: var(--bg);
+  color: var(--muted); font-family: ui-monospace, monospace; font-size: 13px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.url a { color: var(--accent); }
+.viewer-body { position: relative; flex: 1; overflow: auto; background: #fff; }
+#shot { display: block; width: 100%; }
+#frame { width: 100%; height: 100%; border: 0; background: #fff; }
+.loading {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: var(--panel); color: var(--muted); text-align: center; padding: 20px;
+}
+.note {
+  position: absolute; bottom: 0; left: 0; right: 0; margin: 0; padding: 6px 10px;
+  background: rgba(15,17,21,.85); color: var(--muted); font-size: 13px;
+}
+.hint { margin: 0 0 10px; color: var(--muted); }
+#map { height: 360px; border-radius: 8px; }
+.types { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.type {
+  padding: 10px; border-radius: 8px; text-align: left;
+  background: var(--bg); border: 2px solid var(--line);
+}
+.type.selected { border-color: var(--accent); }
+.type.correct { border-color: var(--accent); background: #12301f; }
+.type.wrong { border-color: var(--bad); background: #331616; }
+.result { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+.result-title { font-size: 20px; font-weight: 700; margin: 0 0 6px; }
+.result a { color: var(--accent); }
+.tag {
+  display: inline-block; padding: 1px 7px; border-radius: 4px; font-size: 12px;
+  background: #2b2412; color: var(--warn); border: 1px solid #5a4a1c;
+}
+.big { font-size: 34px; font-weight: 800; color: var(--accent); }
+#end-list li { margin: 6px 0; }
+#end-list a { color: var(--accent); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; height: auto; }
+  .viewer { height: 60vh; }
+  .choices { grid-template-columns: 1fr; }
+}

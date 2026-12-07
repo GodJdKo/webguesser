@@ -1,0 +1,4558 @@
+{
+ "genere_le": "2026-12-07",
+ "methode": "voir README.md",
+ "sites": [
+  {
+   "url": "https://neal.fun",
+   "domaine": "neal.fun",
+   "categorie": "experience",
+   "description": "Jeux et expériences interactives de Neal Agarwal",
+   "hebergement": {
+    "ip": "104.20.32.222",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "CSP frame-ancestors 'self' https://*.neal.fun https://neal.fun https://www.boredbutton.com"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://theuselessweb.com",
+   "domaine": "theuselessweb.com",
+   "categorie": "experience",
+   "description": "Bouton qui envoie vers un site inutile au hasard",
+   "hebergement": {
+    "ip": "63.176.8.218",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Frankfurt am Main",
+    "lat": 50.1155,
+    "lon": 8.6842,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Frankfurt am Main",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://windows93.net",
+   "domaine": "windows93.net",
+   "categorie": "experience",
+   "description": "Faux système d'exploitation parodique dans le navigateur",
+   "hebergement": {
+    "ip": "37.187.152.14",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Gravelines",
+    "lat": 50.9865,
+    "lon": 2.1281,
+    "reseau": "AS16276 OVH SAS",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Gravelines / Roubaix), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Roubaix",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://pointerpointer.com",
+   "domaine": "pointerpointer.com",
+   "categorie": "experience",
+   "description": "Photos de gens qui pointent vers ton curseur",
+   "hebergement": {
+    "ip": "104.21.38.89",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://zoomquilt.org",
+   "domaine": "zoomquilt.org",
+   "categorie": "experience",
+   "description": "Zoom infini dans une peinture",
+   "hebergement": {
+    "ip": "104.21.87.96",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://thisissand.com",
+   "domaine": "thisissand.com",
+   "categorie": "experience",
+   "description": "Dessin avec du sable qui tombe",
+   "hebergement": {
+    "ip": "198.58.116.172",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Richardson",
+    "lat": 32.9482,
+    "lon": -96.7297,
+    "reseau": "AS63949 Akamai Connected Cloud (Linode)",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Richardson / Plano), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Plano",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://weavesilk.com",
+   "domaine": "weavesilk.com",
+   "categorie": "experience",
+   "description": "Dessin génératif symétrique",
+   "hebergement": {
+    "ip": "52.222.154.127",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Saint-Denis",
+    "lat": 48.9356,
+    "lon": 2.3539,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": "Amazon CloudFront",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Amazon CloudFront) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://radio.garden",
+   "domaine": "radio.garden",
+   "categorie": "outil",
+   "description": "Globe pour écouter les radios du monde",
+   "hebergement": {
+    "ip": "104.26.12.127",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://findtheinvisiblecow.com",
+   "domaine": "findtheinvisiblecow.com",
+   "categorie": "jeu",
+   "description": "Trouver une vache invisible au son",
+   "hebergement": {
+    "ip": "99.86.109.70",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Saint-Denis",
+    "lat": 48.9356,
+    "lon": 2.3539,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": "Amazon CloudFront",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Amazon CloudFront) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://ncase.me",
+   "domaine": "ncase.me",
+   "categorie": "experience",
+   "description": "Explications interactives de Nicky Case",
+   "hebergement": {
+    "ip": "185.199.111.153",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc. (GitHub Pages)",
+    "cdn": "GitHub Pages (Fastly)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (GitHub Pages (Fastly)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://paperplanes.world",
+   "domaine": "paperplanes.world",
+   "categorie": "experience",
+   "description": "Avions en papier virtuels (expérience Google)",
+   "hebergement": {
+    "ip": "216.239.36.21",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Council Bluffs",
+    "lat": 41.2619,
+    "lon": -95.8608,
+    "reseau": "AS15169 Google LLC",
+    "cdn": "Google (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Google (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Jose",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://patatap.com",
+   "domaine": "patatap.com",
+   "categorie": "experience",
+   "description": "Clavier qui joue des sons et animations",
+   "hebergement": {
+    "ip": "216.239.36.21",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Council Bluffs",
+    "lat": 41.2619,
+    "lon": -95.8608,
+    "reseau": "AS15169 Google LLC",
+    "cdn": "Google (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Google (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Jose",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://koalastothemax.com",
+   "domaine": "koalastothemax.com",
+   "categorie": "experience",
+   "description": "Image qui se révèle au survol de la souris",
+   "hebergement": {
+    "ip": "162.241.226.220",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Phoenix",
+    "lat": 33.4484,
+    "lon": -112.074,
+    "reseau": "AS31898 Oracle Corporation (Bluehost)",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Phoenix",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://staggeringbeauty.com",
+   "domaine": "staggeringbeauty.com",
+   "categorie": "experience",
+   "description": "Ver noir à secouer (flashs lumineux)",
+   "hebergement": {
+    "ip": "69.163.183.130",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Hillsboro",
+    "lat": 45.5229,
+    "lon": -122.9898,
+    "reseau": "AS26347 DreamHost",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Hillsboro / Portland), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Portland",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": "attention: flashs"
+  },
+  {
+   "url": "https://hackertyper.net",
+   "domaine": "hackertyper.net",
+   "categorie": "experience",
+   "description": "Faux terminal de hacker",
+   "hebergement": {
+    "ip": "185.199.108.153",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc. (GitHub Pages)",
+    "cdn": "GitHub Pages (Fastly)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (GitHub Pages (Fastly)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://cat-bounce.com",
+   "domaine": "cat-bounce.com",
+   "categorie": "experience",
+   "description": "Chats qui rebondissent",
+   "hebergement": {
+    "ip": "208.113.158.104",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS26347 DreamHost",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Ashburn / Washington), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://papertoilet.com",
+   "domaine": "papertoilet.com",
+   "categorie": "experience",
+   "description": "Rouleau de papier toilette à dérouler",
+   "hebergement": {
+    "ip": "77.61.124.254",
+    "cname": null,
+    "pays": "NL",
+    "pays_nom": "Pays-Bas",
+    "ville": "Etten-Leur",
+    "lat": 51.5706,
+    "lon": 4.6373,
+    "reseau": "AS1136 KPN B.V.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Etten-Leur / Rucphen), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Rucphen",
+     "pays": "NL"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://puginarug.com",
+   "domaine": "puginarug.com",
+   "categorie": "experience",
+   "description": "Un carlin sur un tapis",
+   "hebergement": {
+    "ip": "35.157.26.135",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Frankfurt am Main",
+    "lat": 50.1155,
+    "lon": 8.6842,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Frankfurt am Main",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://heeeeeeeey.com",
+   "domaine": "heeeeeeeey.com",
+   "categorie": "experience",
+   "description": "Page qui dit heeeey",
+   "hebergement": {
+    "ip": "151.101.65.195",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc.",
+    "cdn": "Fastly",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Fastly) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://eelslap.com",
+   "domaine": "eelslap.com",
+   "categorie": "experience",
+   "description": "Gifler quelqu'un avec une anguille",
+   "hebergement": {
+    "ip": "162.0.235.241",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Phoenix",
+    "lat": 33.4413,
+    "lon": -112.0421,
+    "reseau": "AS22612 Namecheap, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Phoenix / Atlanta), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Atlanta",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://danluu.com",
+   "domaine": "danluu.com",
+   "categorie": "blog",
+   "description": "Blog tech de Dan Luu",
+   "hebergement": {
+    "ip": "188.114.97.2",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://jvns.ca",
+   "domaine": "jvns.ca",
+   "categorie": "blog",
+   "description": "Blog de Julia Evans (programmation, zines)",
+   "hebergement": {
+    "ip": "75.2.60.5",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS16509 Amazon.com, Inc. (Netlify / Global Accelerator)",
+    "cdn": "Netlify",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Netlify) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Seattle",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://paulgraham.com",
+   "domaine": "paulgraham.com",
+   "categorie": "blog",
+   "description": "Essais de Paul Graham",
+   "hebergement": {
+    "ip": "52.4.160.184",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS14618 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Ashburn / Washington), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://kottke.org",
+   "domaine": "kottke.org",
+   "categorie": "blog",
+   "description": "Blog de liens de Jason Kottke, depuis 1998",
+   "hebergement": {
+    "ip": "104.21.36.86",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://daringfireball.net",
+   "domaine": "daringfireball.net",
+   "categorie": "blog",
+   "description": "Blog de John Gruber sur Apple",
+   "hebergement": {
+    "ip": "104.26.5.133",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://gwern.net",
+   "domaine": "gwern.net",
+   "categorie": "blog",
+   "description": "Essais longs de Gwern",
+   "hebergement": {
+    "ip": "104.26.10.177",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://waitbutwhy.com",
+   "domaine": "waitbutwhy.com",
+   "categorie": "blog",
+   "description": "Articles illustrés de Tim Urban",
+   "hebergement": {
+    "ip": "188.114.96.2",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://idlewords.com",
+   "domaine": "idlewords.com",
+   "categorie": "blog",
+   "description": "Blog de Maciej Cegłowski",
+   "hebergement": {
+    "ip": "107.181.87.8",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Rancho Cordova",
+    "lat": 38.5891,
+    "lon": -121.3027,
+    "reseau": "AS55106 Datacate Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Rancho Cordova",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://solar.lowtechmagazine.com",
+   "domaine": "solar.lowtechmagazine.com",
+   "categorie": "blog",
+   "description": "Magazine low-tech hébergé sur un serveur solaire",
+   "hebergement": {
+    "ip": "84.79.2.129",
+    "cname": null,
+    "pays": "ES",
+    "pays_nom": "Espagne",
+    "ville": "Barcelona",
+    "lat": 41.3888,
+    "lon": 2.159,
+    "reseau": "AS12479 Orange Espagne SA",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Barcelona / Sabadell), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Sabadell",
+     "pays": "ES"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://xkcd.com",
+   "domaine": "xkcd.com",
+   "categorie": "webcomic",
+   "description": "Webcomic de Randall Munroe",
+   "hebergement": {
+    "ip": "151.101.192.67",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc.",
+    "cdn": "Fastly",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Fastly) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://drewdevault.com",
+   "domaine": "drewdevault.com",
+   "categorie": "blog",
+   "description": "Blog de Drew DeVault",
+   "hebergement": {
+    "ip": "46.23.81.157",
+    "cname": null,
+    "pays": "NL",
+    "pays_nom": "Pays-Bas",
+    "ville": "Amsterdam",
+    "lat": 52.374,
+    "lon": 4.8897,
+    "reseau": "AS60131 High5! B.V.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Amsterdam",
+     "pays": "NL"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://sive.rs",
+   "domaine": "sive.rs",
+   "categorie": "blog",
+   "description": "Blog de Derek Sivers",
+   "hebergement": {
+    "ip": "149.248.16.215",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Los Angeles",
+    "lat": 34.0614,
+    "lon": -118.2385,
+    "reseau": "AS20473 The Constant Company, LLC (Vultr)",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Los Angeles",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://blog.codinghorror.com",
+   "domaine": "blog.codinghorror.com",
+   "categorie": "blog",
+   "description": "Blog de Jeff Atwood",
+   "hebergement": {
+    "ip": "104.26.7.161",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://eev.ee",
+   "domaine": "eev.ee",
+   "categorie": "blog",
+   "description": "Blog d'Eevee (code, jeux)",
+   "hebergement": {
+    "ip": "45.79.41.207",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Richardson",
+    "lat": 32.9482,
+    "lon": -96.7297,
+    "reseau": "AS63949 Akamai Connected Cloud (Linode)",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Richardson / Plano), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Plano",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://brr.fyi",
+   "domaine": "brr.fyi",
+   "categorie": "blog",
+   "description": "Blog d'une personne vivant en Antarctique",
+   "hebergement": {
+    "ip": "52.222.169.21",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Saint-Denis",
+    "lat": 48.9356,
+    "lon": 2.3539,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": "Amazon CloudFront",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Amazon CloudFront) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://fabiensanglard.net",
+   "domaine": "fabiensanglard.net",
+   "categorie": "blog",
+   "description": "Blog de Fabien Sanglard (code source de jeux)",
+   "hebergement": {
+    "ip": "108.179.235.106",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS31898 Oracle Corporation",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Ashburn / Washington), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://jakearchibald.com",
+   "domaine": "jakearchibald.com",
+   "categorie": "blog",
+   "description": "Blog de Jake Archibald (web)",
+   "hebergement": {
+    "ip": "172.67.143.14",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: DENY"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://ciechanow.ski",
+   "domaine": "ciechanow.ski",
+   "categorie": "blog",
+   "description": "Articles interactifs de Bartosz Ciechanowski",
+   "hebergement": {
+    "ip": "143.198.60.216",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Santa Clara",
+    "lat": 37.3924,
+    "lon": -121.9623,
+    "reseau": "AS14061 DigitalOcean, LLC",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Santa Clara / San Jose), pays concordant"
+    ],
+    "source_2": {
+     "ville": "San Jose",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://blog.fefe.de",
+   "domaine": "blog.fefe.de",
+   "categorie": "blog",
+   "description": "Blog politique/tech de Fefe (allemand)",
+   "hebergement": {
+    "ip": "31.15.64.162",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Nuremberg",
+    "lat": 49.4542,
+    "lon": 11.0775,
+    "reseau": "AS31333 Hosting.de GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Nuremberg / Koln), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Koln",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://sebsauvage.net",
+   "domaine": "sebsauvage.net",
+   "categorie": "page perso",
+   "description": "Site perso de Sébastien Sauvage (FR)",
+   "hebergement": {
+    "ip": "91.134.229.13",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Gravelines",
+    "lat": 50.9865,
+    "lon": 2.1281,
+    "reseau": "AS16276 OVH SAS",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Gravelines / Paris), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://sheep.horse",
+   "domaine": "sheep.horse",
+   "categorie": "blog",
+   "description": "Blog perso d'Andrew Stephens",
+   "hebergement": {
+    "ip": "167.99.123.142",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Clifton",
+    "lat": 40.8344,
+    "lon": -74.1377,
+    "reseau": "AS14061 DigitalOcean, LLC",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Clifton",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://smbc-comics.com",
+   "domaine": "smbc-comics.com",
+   "categorie": "webcomic",
+   "description": "Webcomic Saturday Morning Breakfast Cereal",
+   "hebergement": {
+    "ip": "34.110.190.161",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Kansas City",
+    "lat": 39.0997,
+    "lon": -94.5786,
+    "reseau": "AS396982 Google LLC (Cloud LB)",
+    "cdn": "Google (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Google (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Kansas City",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://100r.ca",
+   "domaine": "100r.ca",
+   "categorie": "page perso",
+   "description": "Studio Hundred Rabbits (vie sur un voilier)",
+   "hebergement": {
+    "ip": "185.199.109.153",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc. (GitHub Pages)",
+    "cdn": "GitHub Pages (Fastly)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (GitHub Pages (Fastly)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://wiki.xxiivv.com",
+   "domaine": "wiki.xxiivv.com",
+   "categorie": "page perso",
+   "description": "Wiki personnel de Devine Lu Linvega",
+   "hebergement": {
+    "ip": "185.199.108.153",
+    "cname": "xxiivv.github.io",
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc. (GitHub Pages)",
+    "cdn": "GitHub Pages (Fastly)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (GitHub Pages (Fastly)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://melonking.net",
+   "domaine": "melonking.net",
+   "categorie": "page perso",
+   "description": "Site perso rétro Neocities-style",
+   "hebergement": {
+    "ip": "198.51.233.1",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Portland",
+    "lat": 45.5234,
+    "lon": -122.6762,
+    "reseau": "AS395409 Neocities",
+    "cdn": "Neocities (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Neocities (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Portland",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://cyber.dabamos.de",
+   "domaine": "cyber.dabamos.de",
+   "categorie": "page perso",
+   "description": "Site perso rétro (Allemagne)",
+   "hebergement": {
+    "ip": "152.53.1.206",
+    "cname": null,
+    "pays": "AT",
+    "pays_nom": "Autriche",
+    "ville": "Vienna",
+    "lat": 48.2085,
+    "lon": 16.3721,
+    "reseau": "AS197540 netcup GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Vienna",
+     "pays": "AT"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://abehiroshi.la.coocan.jp",
+   "domaine": "abehiroshi.la.coocan.jp",
+   "categorie": "page perso",
+   "description": "Site officiel de l'acteur Hiroshi Abe, inchangé depuis les années 90",
+   "hebergement": {
+    "ip": "138.2.8.255",
+    "cname": null,
+    "pays": "JP",
+    "pays_nom": "Japon",
+    "ville": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "reseau": "AS31898 Oracle Corporation",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Tokyo / Inzai), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Inzai",
+     "pays": "JP"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://tilde.club",
+   "domaine": "tilde.club",
+   "categorie": "communaute",
+   "description": "Serveur Unix partagé avec pages perso",
+   "hebergement": {
+    "ip": "142.44.150.184",
+    "cname": null,
+    "pays": "CA",
+    "pays_nom": "Canada",
+    "ville": "Beauharnois",
+    "lat": 45.3134,
+    "lon": -73.8725,
+    "reseau": "AS16276 OVH SAS",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Beauharnois / Montreal), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Montreal",
+     "pays": "CA"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://tilde.town",
+   "domaine": "tilde.town",
+   "categorie": "communaute",
+   "description": "Serveur Unix communautaire",
+   "hebergement": {
+    "ip": "23.133.40.12",
+    "cname": null,
+    "pays": "CA",
+    "pays_nom": "Canada",
+    "ville": "Ottawa",
+    "lat": 45.3211,
+    "lon": -75.7391,
+    "reseau": "AS401604 Colocataires Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Ottawa",
+     "pays": "CA"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://sdf.org",
+   "domaine": "sdf.org",
+   "categorie": "communaute",
+   "description": "Club Unix public depuis 1987",
+   "hebergement": {
+    "ip": "205.166.94.16",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Seattle",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "reseau": "AS14361 HopOne Internet Corporation",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Seattle",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://textfiles.com",
+   "domaine": "textfiles.com",
+   "categorie": "archive",
+   "description": "Archive de fichiers texte des BBS",
+   "hebergement": {
+    "ip": "208.86.224.90",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Durham",
+    "lat": 35.994,
+    "lon": -78.8986,
+    "reseau": "AS36236 NetActuate, Inc",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Durham",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://512kb.club",
+   "domaine": "512kb.club",
+   "categorie": "annuaire",
+   "description": "Liste de sites très légers",
+   "hebergement": {
+    "ip": "208.94.116.120",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "New York City",
+    "lat": 40.7143,
+    "lon": -74.006,
+    "reseau": "AS40630 NearlyFreeSpeech.NET",
+    "cdn": null,
+    "confiance": "moyenne",
+    "remarques": [
+     "IP marquée anycast par ipinfo : le pays est probable, la ville moins"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://wiby.me",
+   "domaine": "wiby.me",
+   "categorie": "moteur de recherche",
+   "description": "Moteur de recherche du web à l'ancienne",
+   "hebergement": {
+    "ip": "172.93.49.252",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "New York City",
+    "lat": 40.7143,
+    "lon": -74.006,
+    "reseau": "AS29802 HIVELOCITY, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "New York City",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://search.marginalia.nu",
+   "domaine": "search.marginalia.nu",
+   "categorie": "moteur de recherche",
+   "description": "Moteur de recherche du petit web",
+   "hebergement": {
+    "ip": "193.183.0.162",
+    "cname": null,
+    "pays": "SE",
+    "pays_nom": "Suède",
+    "ville": "Umeå",
+    "lat": 63.8284,
+    "lon": 20.2597,
+    "reseau": "AS207825 Datarymden Internet AB",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Umeå / Umea), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Umea",
+     "pays": "SE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://neocities.org",
+   "domaine": "neocities.org",
+   "categorie": "entreprise",
+   "description": "Hébergeur de sites perso gratuits",
+   "hebergement": {
+    "ip": "23.143.32.27",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Portland",
+    "lat": 45.5234,
+    "lon": -122.6762,
+    "reseau": "AS395409 Neocities",
+    "cdn": "Neocities (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Neocities (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Portland",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: DENY"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://www.spacejam.com/1996/",
+   "domaine": "www.spacejam.com",
+   "categorie": "entreprise",
+   "description": "Site du film Space Jam de 1996, conservé tel quel",
+   "hebergement": {
+    "ip": "52.71.11.127",
+    "cname": "wbpsites.com",
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS14618 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Ashburn / Washington), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://lingscars.com",
+   "domaine": "lingscars.com",
+   "categorie": "boutique",
+   "description": "Location de voitures au design très chargé (UK)",
+   "hebergement": {
+    "ip": "104.26.12.139",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://arngren.net",
+   "domaine": "arngren.net",
+   "categorie": "boutique",
+   "description": "Boutique norvégienne au design chaotique",
+   "hebergement": {
+    "ip": "178.164.11.106",
+    "cname": null,
+    "pays": "NO",
+    "pays_nom": "Norvège",
+    "ville": "Trondheim",
+    "lat": 63.4305,
+    "lon": 10.3951,
+    "reseau": "AS34087 NTE TELEKOM AS",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Trondheim",
+     "pays": "NO"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://pimoroni.com",
+   "domaine": "pimoroni.com",
+   "categorie": "boutique",
+   "description": "Électronique pour makers (UK)",
+   "hebergement": {
+    "ip": "34.249.181.70",
+    "cname": null,
+    "pays": "IE",
+    "pays_nom": "Irlande",
+    "ville": "Dublin",
+    "lat": 53.3331,
+    "lon": -6.2489,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Dublin",
+     "pays": "IE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://adafruit.com",
+   "domaine": "adafruit.com",
+   "categorie": "boutique",
+   "description": "Électronique pour makers (New York)",
+   "hebergement": {
+    "ip": "172.66.129.120",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: DENY"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://sparkfun.com",
+   "domaine": "sparkfun.com",
+   "categorie": "boutique",
+   "description": "Électronique pour makers (Colorado)",
+   "hebergement": {
+    "ip": "151.101.65.124",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc.",
+    "cdn": "Fastly",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Fastly) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://thomann.de",
+   "domaine": "thomann.de",
+   "categorie": "boutique",
+   "description": "Instruments de musique (Allemagne)",
+   "hebergement": {
+    "ip": "212.204.75.161",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Nuremberg",
+    "lat": 49.4542,
+    "lon": 11.0775,
+    "reseau": "AS8767 M-net Telekommunikations GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Nuremberg / Munich), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Munich",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://leevalley.com",
+   "domaine": "leevalley.com",
+   "categorie": "boutique",
+   "description": "Outils de menuiserie (Canada)",
+   "hebergement": {
+    "ip": "76.76.21.21",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Rockledge",
+    "lat": 28.3508,
+    "lon": -80.7253,
+    "reseau": "AS16509 Amazon.com, Inc. (Vercel)",
+    "cdn": "Vercel",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Vercel) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Los Angeles",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://tindie.com",
+   "domaine": "tindie.com",
+   "categorie": "boutique",
+   "description": "Marché de matériel fait par des indépendants",
+   "hebergement": {
+    "ip": "172.67.70.89",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://bookshop.org",
+   "domaine": "bookshop.org",
+   "categorie": "boutique",
+   "description": "Librairie en ligne pour libraires indépendants",
+   "hebergement": {
+    "ip": "104.18.23.66",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://mechanicalkeyboards.com",
+   "domaine": "mechanicalkeyboards.com",
+   "categorie": "boutique",
+   "description": "Claviers mécaniques",
+   "hebergement": {
+    "ip": "23.227.38.65",
+    "cname": null,
+    "pays": "CA",
+    "pays_nom": "Canada",
+    "ville": "Ottawa",
+    "lat": 45.4166,
+    "lon": -75.6904,
+    "reseau": "AS13335 Cloudflare, Inc. (Shopify)",
+    "cdn": "Shopify (Cloudflare)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Shopify (Cloudflare)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Ottawa",
+     "pays": "CA"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://teapigs.co.uk",
+   "domaine": "teapigs.co.uk",
+   "categorie": "boutique",
+   "description": "Thé (UK)",
+   "hebergement": {
+    "ip": "23.227.38.32",
+    "cname": null,
+    "pays": "CA",
+    "pays_nom": "Canada",
+    "ville": "Ottawa",
+    "lat": 45.4166,
+    "lon": -75.6904,
+    "reseau": "AS13335 Cloudflare, Inc. (Shopify)",
+    "cdn": "Shopify (Cloudflare)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Shopify (Cloudflare)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Ottawa",
+     "pays": "CA"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://woolandthegang.com",
+   "domaine": "woolandthegang.com",
+   "categorie": "boutique",
+   "description": "Laine et kits de tricot (UK)",
+   "hebergement": {
+    "ip": "104.26.12.41",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://berkshirehathaway.com",
+   "domaine": "berkshirehathaway.com",
+   "categorie": "entreprise",
+   "description": "Site ultra-minimaliste du conglomérat de Warren Buffett",
+   "hebergement": {
+    "ip": "192.124.249.118",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Menifee",
+    "lat": 33.7283,
+    "lon": -117.1464,
+    "reseau": "AS30148 Sucuri",
+    "cdn": "Sucuri",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Sucuri) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Perris Valley",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://craigslist.org",
+   "domaine": "craigslist.org",
+   "categorie": "entreprise",
+   "description": "Petites annonces",
+   "hebergement": {
+    "ip": "208.82.237.129",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS22414 Craigslist, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Ashburn / San Francisco), pays concordant"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://fairphone.com",
+   "domaine": "fairphone.com",
+   "categorie": "entreprise",
+   "description": "Smartphones réparables (Pays-Bas)",
+   "hebergement": {
+    "ip": "194.42.75.211",
+    "cname": null,
+    "pays": "BE",
+    "pays_nom": "Belgique",
+    "ville": "Brussels",
+    "lat": 50.8505,
+    "lon": 4.3488,
+    "reseau": "AS3257 GTT Communications Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Brussels",
+     "pays": "BE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://frame.work",
+   "domaine": "frame.work",
+   "categorie": "entreprise",
+   "description": "Ordinateurs portables réparables",
+   "hebergement": {
+    "ip": "104.20.35.52",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://sr.ht",
+   "domaine": "sr.ht",
+   "categorie": "entreprise",
+   "description": "Forge logicielle SourceHut",
+   "hebergement": {
+    "ip": "46.23.81.159",
+    "cname": null,
+    "pays": "NL",
+    "pays_nom": "Pays-Bas",
+    "ville": "Amsterdam",
+    "lat": 52.374,
+    "lon": 4.8897,
+    "reseau": "AS60131 High5! B.V.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Amsterdam",
+     "pays": "NL"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://teenage.engineering",
+   "domaine": "teenage.engineering",
+   "categorie": "entreprise",
+   "description": "Synthétiseurs et design (Suède)",
+   "hebergement": {
+    "ip": "18.155.129.63",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Saint-Denis",
+    "lat": 48.9356,
+    "lon": 2.3539,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": "Amazon CloudFront",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Amazon CloudFront) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://panic.com",
+   "domaine": "panic.com",
+   "categorie": "entreprise",
+   "description": "Éditeur de logiciels et jeux (Portland)",
+   "hebergement": {
+    "ip": "172.67.68.104",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://37signals.com",
+   "domaine": "37signals.com",
+   "categorie": "entreprise",
+   "description": "Éditeur de Basecamp",
+   "hebergement": {
+    "ip": "104.18.1.135",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://mullvad.net",
+   "domaine": "mullvad.net",
+   "categorie": "entreprise",
+   "description": "VPN (Suède)",
+   "hebergement": {
+    "ip": "45.83.223.209",
+    "cname": null,
+    "pays": "SE",
+    "pays_nom": "Suède",
+    "ville": "Malmö",
+    "lat": 55.6059,
+    "lon": 13.0007,
+    "reseau": "AS39351 31173 Services AB",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Malmö / Malmo), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Malmo",
+     "pays": "SE"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://hetzner.com",
+   "domaine": "hetzner.com",
+   "categorie": "entreprise",
+   "description": "Hébergeur (Allemagne)",
+   "hebergement": {
+    "ip": "213.133.116.44",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Falkenstein",
+    "lat": 51.2236,
+    "lon": 9.0941,
+    "reseau": "AS24940 Hetzner Online GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Falkenstein / Eching), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Eching",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://infomaniak.com",
+   "domaine": "infomaniak.com",
+   "categorie": "entreprise",
+   "description": "Hébergeur (Suisse)",
+   "hebergement": {
+    "ip": "185.125.25.1",
+    "cname": null,
+    "pays": "CH",
+    "pays_nom": "Suisse",
+    "ville": "Geneva",
+    "lat": 46.2022,
+    "lon": 6.1457,
+    "reseau": "AS29222 Infomaniak",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Geneva / Carouge), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Carouge",
+     "pays": "CH"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://1984.is",
+   "domaine": "1984.is",
+   "categorie": "entreprise",
+   "description": "Hébergeur (Islande)",
+   "hebergement": {
+    "ip": "185.112.145.80",
+    "cname": null,
+    "pays": "IS",
+    "pays_nom": "Islande",
+    "ville": "Reykjavik area",
+    "lat": 63.8559,
+    "lon": -21.3834,
+    "reseau": "AS44925 1984 ehf",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Reykjavik",
+     "pays": "IS"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://bahnhof.se",
+   "domaine": "bahnhof.se",
+   "categorie": "entreprise",
+   "description": "FAI et hébergeur (Suède)",
+   "hebergement": {
+    "ip": "213.136.63.73",
+    "cname": null,
+    "pays": "SE",
+    "pays_nom": "Suède",
+    "ville": "Stockholm",
+    "lat": 59.4032,
+    "lon": 17.9448,
+    "reseau": "AS8473 Bahnhof AB",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Stockholm",
+     "pays": "SE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://vitsoe.com",
+   "domaine": "vitsoe.com",
+   "categorie": "entreprise",
+   "description": "Mobilier de Dieter Rams",
+   "hebergement": {
+    "ip": "100.29.246.88",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS14618 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Ashburn / Washington), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://sakura.ad.jp",
+   "domaine": "sakura.ad.jp",
+   "categorie": "entreprise",
+   "description": "Hébergeur (Japon)",
+   "hebergement": {
+    "ip": "163.43.179.80",
+    "cname": null,
+    "pays": "JP",
+    "pays_nom": "Japon",
+    "ville": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "reseau": "AS9370 SAKURA Internet Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Tokyo",
+     "pays": "JP"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://news.ycombinator.com",
+   "domaine": "news.ycombinator.com",
+   "categorie": "forum",
+   "description": "Hacker News",
+   "hebergement": {
+    "ip": "209.216.230.207",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Diego",
+    "lat": 32.7157,
+    "lon": -117.1647,
+    "reseau": "AS21581 M5 Computer Security",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "San Diego",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: DENY"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://lobste.rs",
+   "domaine": "lobste.rs",
+   "categorie": "forum",
+   "description": "Forum de liens tech",
+   "hebergement": {
+    "ip": "64.177.113.22",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Elk Grove Village",
+    "lat": 42.0039,
+    "lon": -87.9703,
+    "reseau": "AS20473 The Constant Company, LLC (Vultr)",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Elk Grove",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://metafilter.com",
+   "domaine": "metafilter.com",
+   "categorie": "forum",
+   "description": "Communauté de liens depuis 1999",
+   "hebergement": {
+    "ip": "104.26.6.211",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://slashdot.org",
+   "domaine": "slashdot.org",
+   "categorie": "forum",
+   "description": "News for nerds",
+   "hebergement": {
+    "ip": "104.18.5.215",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://tildes.net",
+   "domaine": "tildes.net",
+   "categorie": "forum",
+   "description": "Forum de discussion sans pub",
+   "hebergement": {
+    "ip": "54.39.49.122",
+    "cname": null,
+    "pays": "CA",
+    "pays_nom": "Canada",
+    "ville": "Beauharnois",
+    "lat": 45.3134,
+    "lon": -73.8725,
+    "reseau": "AS16276 OVH SAS",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Beauharnois-Salaberry",
+     "pays": "CA"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: DENY"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://forum.arduino.cc",
+   "domaine": "forum.arduino.cc",
+   "categorie": "forum",
+   "description": "Forum Arduino",
+   "hebergement": {
+    "ip": "184.104.178.51",
+    "cname": "arduino.hosted-by-discourse.com",
+    "pays": "IE",
+    "pays_nom": "Irlande",
+    "ville": "Dublin",
+    "lat": 53.3331,
+    "lon": -6.2489,
+    "reseau": "AS394230 Civilized Discourse Construction Kit, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "forum hébergé par Discourse (datacenter de l'hébergeur, pas de l'organisation)"
+    ],
+    "source_2": {
+     "ville": "Dublin",
+     "pays": "IE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://discuss.python.org",
+   "domaine": "discuss.python.org",
+   "categorie": "forum",
+   "description": "Forum Python",
+   "hebergement": {
+    "ip": "184.105.99.75",
+    "cname": "python1.hosted-by-discourse.com",
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Seattle",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "reseau": "AS394230 Civilized Discourse Construction Kit, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "forum hébergé par Discourse (datacenter de l'hébergeur, pas de l'organisation)"
+    ],
+    "source_2": {
+     "ville": "Seattle",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://linuxquestions.org",
+   "domaine": "linuxquestions.org",
+   "categorie": "forum",
+   "description": "Forum d'entraide Linux",
+   "hebergement": {
+    "ip": "35.244.195.25",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Kansas City",
+    "lat": 39.0997,
+    "lon": -94.5786,
+    "reseau": "AS396982 Google LLC (Cloud LB)",
+    "cdn": "Google (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Google (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Kansas City",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://bbs.archlinux.org",
+   "domaine": "bbs.archlinux.org",
+   "categorie": "forum",
+   "description": "Forum Arch Linux",
+   "hebergement": {
+    "ip": "209.126.35.82",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Wilmington",
+    "lat": 39.7434,
+    "lon": -75.5827,
+    "reseau": "AS11019 HAProxy Technologies, Inc.",
+    "cdn": "HAProxy edge",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (HAProxy edge) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Philadelphia",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: deny"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://community.openstreetmap.org",
+   "domaine": "community.openstreetmap.org",
+   "categorie": "forum",
+   "description": "Forum OpenStreetMap",
+   "hebergement": {
+    "ip": "87.252.214.112",
+    "cname": null,
+    "pays": "IE",
+    "pays_nom": "Irlande",
+    "ville": "Dublin",
+    "lat": 53.3331,
+    "lon": -6.2489,
+    "reseau": "AS15830 Equinix (EMEA)",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Dublin",
+     "pays": "IE"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://boards.straightdope.com",
+   "domaine": "boards.straightdope.com",
+   "categorie": "forum",
+   "description": "Forum de questions-réponses",
+   "hebergement": {
+    "ip": "184.105.99.106",
+    "cname": "straightdope.hosted-by-discourse.com",
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Seattle",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "reseau": "AS394230 Civilized Discourse Construction Kit, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "forum hébergé par Discourse (datacenter de l'hébergeur, pas de l'organisation)"
+    ],
+    "source_2": {
+     "ville": "Seattle",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": false,
+    "detail": "X-Frame-Options: SAMEORIGIN"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://linuxfr.org",
+   "domaine": "linuxfr.org",
+   "categorie": "forum",
+   "description": "Actualités et forum Linux (FR)",
+   "hebergement": {
+    "ip": "213.36.253.103",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Paris",
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "reseau": "AS12322 Free SAS",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://ptt.cc",
+   "domaine": "ptt.cc",
+   "categorie": "forum",
+   "description": "Plus grand BBS de Taïwan (version web)",
+   "hebergement": {
+    "ip": "140.112.172.5",
+    "cname": null,
+    "pays": "TW",
+    "pays_nom": "Taïwan",
+    "ville": "Taipei",
+    "lat": 25.0531,
+    "lon": 121.5264,
+    "reseau": "AS17716 National Taiwan University",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Taipei",
+     "pays": "TW"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": "certains sous-forums adultes, page d'accueil sûre"
+  },
+  {
+   "url": "https://mybroadband.co.za",
+   "domaine": "mybroadband.co.za",
+   "categorie": "forum",
+   "description": "Actualités tech et forum (Afrique du Sud)",
+   "hebergement": {
+    "ip": "104.20.34.25",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://c2.com",
+   "domaine": "c2.com",
+   "categorie": "wiki",
+   "description": "Le tout premier wiki (Ward Cunningham)",
+   "hebergement": {
+    "ip": "198.199.96.69",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7309,
+    "lon": -122.3886,
+    "reseau": "AS14061 DigitalOcean, LLC",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://esolangs.org",
+   "domaine": "esolangs.org",
+   "categorie": "wiki",
+   "description": "Wiki des langages ésotériques",
+   "hebergement": {
+    "ip": "46.43.2.108",
+    "cname": null,
+    "pays": "GB",
+    "pays_nom": "Royaume-Uni",
+    "ville": "York",
+    "lat": 53.9576,
+    "lon": -1.0827,
+    "reseau": "AS35425 Iomart Managed Services Limited",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "York",
+     "pays": "GB"
+    }
+   },
+   "iframe": {
+    "autorise": true,
+    "detail": "aucun en-tête bloquant (à confirmer en vrai, du JS peut bloquer l'iframe)"
+   },
+   "jouable_carte": true,
+   "incertain": false,
+   "note": null
+  },
+  {
+   "url": "https://oeis.org",
+   "domaine": "oeis.org",
+   "categorie": "wiki",
+   "description": "Encyclopédie des suites d'entiers",
+   "hebergement": {
+    "ip": "188.114.97.2",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://wiki.archlinux.org",
+   "domaine": "wiki.archlinux.org",
+   "categorie": "wiki",
+   "description": "Wiki Arch Linux",
+   "hebergement": {
+    "ip": "209.126.35.81",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Wilmington",
+    "lat": 39.7434,
+    "lon": -75.5827,
+    "reseau": "AS11019 HAProxy Technologies, Inc.",
+    "cdn": "HAProxy edge",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (HAProxy edge) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Philadelphia",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://rosettacode.org",
+   "domaine": "rosettacode.org",
+   "categorie": "wiki",
+   "description": "Même tâche dans des centaines de langages",
+   "hebergement": {
+    "ip": "104.18.6.190",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://nethackwiki.com",
+   "domaine": "nethackwiki.com",
+   "categorie": "wiki",
+   "description": "Wiki du jeu NetHack",
+   "hebergement": {
+    "ip": "104.26.8.170",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://lib.ru",
+   "domaine": "lib.ru",
+   "categorie": "archive",
+   "description": "Bibliothèque en ligne russe de Maxim Moshkov",
+   "hebergement": {
+    "ip": "81.176.66.163",
+    "cname": null,
+    "pays": "RU",
+    "pays_nom": "Russie",
+    "ville": "Moscow",
+    "lat": 55.752,
+    "lon": 37.6178,
+    "reseau": "AS8342 JSC RTComm.RU",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Moscow",
+     "pays": "RU"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://cooperhewitt.org",
+   "domaine": "cooperhewitt.org",
+   "categorie": "institution",
+   "description": "Musée du design Smithsonian",
+   "hebergement": {
+    "ip": "141.193.213.11",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Austin",
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "reseau": "AS209242 Cloudflare London, LLC",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Austin",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://rijksmuseum.nl",
+   "domaine": "rijksmuseum.nl",
+   "categorie": "institution",
+   "description": "Musée national d'Amsterdam",
+   "hebergement": {
+    "ip": "20.50.2.49",
+    "cname": null,
+    "pays": "NL",
+    "pays_nom": "Pays-Bas",
+    "ville": "Amsterdam",
+    "lat": 52.374,
+    "lon": 4.8897,
+    "reseau": "AS8075 Microsoft Corporation (Azure)",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Amsterdam",
+     "pays": "NL"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://apod.nasa.gov",
+   "domaine": "apod.nasa.gov",
+   "categorie": "institution",
+   "description": "Image d'astronomie du jour (NASA)",
+   "hebergement": {
+    "ip": "192.0.66.161",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "reseau": "AS2635 Automattic, Inc",
+    "cdn": "Automattic/WordPress VIP",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Automattic/WordPress VIP) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://eso.org",
+   "domaine": "eso.org",
+   "categorie": "institution",
+   "description": "Observatoire européen austral",
+   "hebergement": {
+    "ip": "134.171.75.1",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Garching",
+    "lat": 48.249,
+    "lon": 11.651,
+    "reseau": "AS2117 European Southern Observatory",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Garching",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "http://info.cern.ch",
+   "domaine": "info.cern.ch",
+   "categorie": "institution",
+   "description": "Le premier site web de l'histoire (CERN)",
+   "hebergement": {
+    "ip": "188.184.67.127",
+    "cname": "webafs902.cern.ch",
+    "pays": "CH",
+    "pays_nom": "Suisse",
+    "ville": "Geneva",
+    "lat": 46.2022,
+    "lon": 6.1457,
+    "reseau": "AS513 CERN",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Geneva",
+     "pays": "CH"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": "certificat HTTPS invalide, utiliser http://"
+  },
+  {
+   "url": "https://brittanychiang.com",
+   "domaine": "brittanychiang.com",
+   "categorie": "portfolio",
+   "description": "Portfolio de développeuse",
+   "hebergement": {
+    "ip": "76.76.21.98",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Rockledge",
+    "lat": 28.3508,
+    "lon": -80.7253,
+    "reseau": "AS16509 Amazon.com, Inc. (Vercel)",
+    "cdn": "Vercel",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Vercel) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Los Angeles",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://bruno-simon.com",
+   "domaine": "bruno-simon.com",
+   "categorie": "portfolio",
+   "description": "Portfolio 3D où l'on conduit une voiture",
+   "hebergement": {
+    "ip": "213.130.144.187",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Paris",
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "reseau": "AS47583 Hostinger",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://lynnandtonic.com",
+   "domaine": "lynnandtonic.com",
+   "categorie": "portfolio",
+   "description": "Portfolio de Lynn Fisher",
+   "hebergement": {
+    "ip": "35.157.26.135",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Frankfurt am Main",
+    "lat": 50.1155,
+    "lon": 8.6842,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Frankfurt am Main",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://rauno.me",
+   "domaine": "rauno.me",
+   "categorie": "portfolio",
+   "description": "Portfolio de designer",
+   "hebergement": {
+    "ip": "216.150.16.1",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Miami",
+    "lat": 25.7743,
+    "lon": -80.1937,
+    "reseau": "AS16509 Amazon.com, Inc. (Vercel)",
+    "cdn": "Vercel",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Vercel) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Los Angeles",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://aristidebenoist.com",
+   "domaine": "aristidebenoist.com",
+   "categorie": "portfolio",
+   "description": "Portfolio de développeur créatif",
+   "hebergement": {
+    "ip": "13.249.228.107",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Paris",
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": "Amazon CloudFront",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Amazon CloudFront) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Paris",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://robbowen.digital",
+   "domaine": "robbowen.digital",
+   "categorie": "portfolio",
+   "description": "Portfolio de Rob Bowen",
+   "hebergement": {
+    "ip": "63.176.8.218",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Frankfurt am Main",
+    "lat": 50.1155,
+    "lon": 8.6842,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Frankfurt am Main",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://suckless.org",
+   "domaine": "suckless.org",
+   "categorie": "projet open source",
+   "description": "Logiciels minimalistes",
+   "hebergement": {
+    "ip": "195.201.112.86",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Nuremberg",
+    "lat": 49.4542,
+    "lon": 11.0775,
+    "reseau": "AS24940 Hetzner Online GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Nuremberg",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://openbsd.org",
+   "domaine": "openbsd.org",
+   "categorie": "projet open source",
+   "description": "Système d'exploitation OpenBSD",
+   "hebergement": {
+    "ip": "199.185.178.80",
+    "cname": null,
+    "pays": "CA",
+    "pays_nom": "Canada",
+    "ville": "Calgary",
+    "lat": 51.0501,
+    "lon": -114.0853,
+    "reseau": "AS22512 OpenBSD",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Calgary",
+     "pays": "CA"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://lua.org",
+   "domaine": "lua.org",
+   "categorie": "projet open source",
+   "description": "Langage Lua",
+   "hebergement": {
+    "ip": "46.175.8.47",
+    "cname": null,
+    "pays": "CH",
+    "pays_nom": "Suisse",
+    "ville": "Basel",
+    "lat": 47.5584,
+    "lon": 7.5733,
+    "reseau": "AS199178 Micro Systems Marc Balmer",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Basel / Gipf-Oberfrick), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Gipf-Oberfrick",
+     "pays": "CH"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://haiku-os.org",
+   "domaine": "haiku-os.org",
+   "categorie": "projet open source",
+   "description": "Système d'exploitation Haiku",
+   "hebergement": {
+    "ip": "98.84.224.111",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Ashburn",
+    "lat": 39.0437,
+    "lon": -77.4875,
+    "reseau": "AS14618 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Ashburn / Washington), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://kiwix.org",
+   "domaine": "kiwix.org",
+   "categorie": "projet open source",
+   "description": "Wikipédia hors ligne",
+   "hebergement": {
+    "ip": "185.76.237.184",
+    "cname": null,
+    "pays": "BE",
+    "pays_nom": "Belgique",
+    "ville": "Desteldonk",
+    "lat": 51.1219,
+    "lon": 3.787,
+    "reseau": "AS34762 Combell NV",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Desteldonk / Gent), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Gent",
+     "pays": "BE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://asciiflow.com",
+   "domaine": "asciiflow.com",
+   "categorie": "outil",
+   "description": "Dessin de diagrammes ASCII",
+   "hebergement": {
+    "ip": "188.114.97.2",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://archive.org",
+   "domaine": "archive.org",
+   "categorie": "archive",
+   "description": "Internet Archive",
+   "hebergement": {
+    "ip": "207.241.224.2",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "reseau": "AS7941 Internet Archive",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://hatena.ne.jp",
+   "domaine": "hatena.ne.jp",
+   "categorie": "entreprise",
+   "description": "Services de blog japonais",
+   "hebergement": {
+    "ip": "54.65.11.135",
+    "cname": null,
+    "pays": "JP",
+    "pays_nom": "Japon",
+    "ville": "Tokyo",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "reseau": "AS16509 Amazon.com, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Tokyo",
+     "pays": "JP"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://seznam.cz",
+   "domaine": "seznam.cz",
+   "categorie": "entreprise",
+   "description": "Portail et moteur de recherche tchèque",
+   "hebergement": {
+    "ip": "77.75.79.222",
+    "cname": null,
+    "pays": "CZ",
+    "pays_nom": "Tchéquie",
+    "ville": "Prague",
+    "lat": 50.088,
+    "lon": 14.4208,
+    "reseau": "AS43037 Seznam.cz, a.s.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Prague",
+     "pays": "CZ"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://discourse.nixos.org",
+   "domaine": "discourse.nixos.org",
+   "categorie": "forum",
+   "description": "Forum NixOS",
+   "hebergement": {
+    "ip": "195.62.126.31",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Düsseldorf",
+    "lat": 51.2232,
+    "lon": 6.7793,
+    "reseau": "AS8648 dogado GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Düsseldorf / Castrop-Rauxel), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Castrop-Rauxel",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://codeberg.org",
+   "domaine": "codeberg.org",
+   "categorie": "entreprise",
+   "description": "Forge logicielle associative (Berlin)",
+   "hebergement": {
+    "ip": "217.197.84.140",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Berlin",
+    "lat": 52.5244,
+    "lon": 13.4105,
+    "reseau": "AS29670 IN-Berlin e.V.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Berlin",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://emulation.gametechwiki.com",
+   "domaine": "emulation.gametechwiki.com",
+   "categorie": "wiki",
+   "description": "Wiki de l'émulation de jeux",
+   "hebergement": {
+    "ip": "172.67.213.29",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://tuxgraphics.org",
+   "domaine": "tuxgraphics.org",
+   "categorie": "page perso",
+   "description": "Projets électroniques et Linux",
+   "hebergement": {
+    "ip": "46.19.37.193",
+    "cname": null,
+    "pays": "NL",
+    "pays_nom": "Pays-Bas",
+    "ville": "Amsterdam",
+    "lat": 52.374,
+    "lon": 4.8897,
+    "reseau": "AS196752 Tilaa B.V.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Amsterdam",
+     "pays": "NL"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://tedium.co",
+   "domaine": "tedium.co",
+   "categorie": "blog",
+   "description": "Newsletter sur le côté bizarre de la tech",
+   "hebergement": {
+    "ip": "172.67.168.176",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://amigaworld.net",
+   "domaine": "amigaworld.net",
+   "categorie": "forum",
+   "description": "Communauté Amiga",
+   "hebergement": {
+    "ip": "85.25.46.186",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Strasbourg",
+    "lat": 48.5839,
+    "lon": 7.7455,
+    "reseau": "AS29066 velia.net Internetdienste GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Strasbourg",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://votv.dev",
+   "domaine": "votv.dev",
+   "categorie": "jeu",
+   "description": "Site du jeu indé Voices of the Void",
+   "hebergement": {
+    "ip": "188.114.97.2",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://utsushimi.neocities.org",
+   "domaine": "utsushimi.neocities.org",
+   "categorie": "page perso",
+   "description": "Page perso Neocities",
+   "hebergement": {
+    "ip": "23.143.32.75",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Portland",
+    "lat": 45.5234,
+    "lon": -122.6762,
+    "reseau": "AS395409 Neocities",
+    "cdn": "Neocities (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Neocities (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Portland",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  },
+  {
+   "url": "https://fluffyhyena.neocities.org",
+   "domaine": "fluffyhyena.neocities.org",
+   "categorie": "page perso",
+   "description": "Page perso Neocities",
+   "hebergement": {
+    "ip": "23.143.32.75",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Portland",
+    "lat": 45.5234,
+    "lon": -122.6762,
+    "reseau": "AS395409 Neocities",
+    "cdn": "Neocities (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Neocities (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Portland",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  },
+  {
+   "url": "https://area-51.neocities.org",
+   "domaine": "area-51.neocities.org",
+   "categorie": "page perso",
+   "description": "Page perso Neocities",
+   "hebergement": {
+    "ip": "23.143.32.75",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Portland",
+    "lat": 45.5234,
+    "lon": -122.6762,
+    "reseau": "AS395409 Neocities",
+    "cdn": "Neocities (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Neocities (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Portland",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  },
+  {
+   "url": "https://swingswingsubmarine.com",
+   "domaine": "swingswingsubmarine.com",
+   "categorie": "entreprise",
+   "description": "Studio de jeux vidéo (France)",
+   "hebergement": {
+    "ip": "213.186.33.4",
+    "cname": null,
+    "pays": "FR",
+    "pays_nom": "France",
+    "ville": "Gravelines",
+    "lat": 50.9865,
+    "lon": 2.1281,
+    "reseau": "AS16276 OVH SAS",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "ville différente selon la base (Gravelines / Roubaix), pays concordant"
+    ],
+    "source_2": {
+     "ville": "Roubaix",
+     "pays": "FR"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://zephoria.org",
+   "domaine": "zephoria.org",
+   "categorie": "blog",
+   "description": "Blog de danah boyd",
+   "hebergement": {
+    "ip": "151.101.0.204",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc.",
+    "cdn": "Fastly",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Fastly) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://ecliptik.com",
+   "domaine": "ecliptik.com",
+   "categorie": "blog",
+   "description": "Blog perso tech",
+   "hebergement": {
+    "ip": "172.67.137.236",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  },
+  {
+   "url": "https://forums.swift.org",
+   "domaine": "forums.swift.org",
+   "categorie": "forum",
+   "description": "Forum du langage Swift",
+   "hebergement": {
+    "ip": "184.105.99.75",
+    "cname": "swift.hosted-by-discourse.com",
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Seattle",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "reseau": "AS394230 Civilized Discourse Construction Kit, Inc.",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [
+     "forum hébergé par Discourse (datacenter de l'hébergeur, pas de l'organisation)"
+    ],
+    "source_2": {
+     "ville": "Seattle",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://jessbpeck.com",
+   "domaine": "jessbpeck.com",
+   "categorie": "portfolio",
+   "description": "Site perso de Jess Peck",
+   "hebergement": {
+    "ip": "185.199.109.153",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc. (GitHub Pages)",
+    "cdn": "GitHub Pages (Fastly)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (GitHub Pages (Fastly)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  },
+  {
+   "url": "https://justingagne.design",
+   "domaine": "justingagne.design",
+   "categorie": "portfolio",
+   "description": "Portfolio de designer",
+   "hebergement": {
+    "ip": "185.199.110.153",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS54113 Fastly, Inc. (GitHub Pages)",
+    "cdn": "GitHub Pages (Fastly)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (GitHub Pages (Fastly)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  },
+  {
+   "url": "https://kradeelav.com",
+   "domaine": "kradeelav.com",
+   "categorie": "portfolio",
+   "description": "Site d'artiste",
+   "hebergement": {
+    "ip": "208.94.117.74",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "New York City",
+    "lat": 40.7143,
+    "lon": -74.006,
+    "reseau": "AS40630 NearlyFreeSpeech.NET",
+    "cdn": null,
+    "confiance": "moyenne",
+    "remarques": [
+     "IP marquée anycast par ipinfo : le pays est probable, la ville moins"
+    ],
+    "source_2": {
+     "ville": "Washington",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  },
+  {
+   "url": "https://caseorganic.com",
+   "domaine": "caseorganic.com",
+   "categorie": "page perso",
+   "description": "Site d'Amber Case",
+   "hebergement": {
+    "ip": "198.51.233.1",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "Portland",
+    "lat": 45.5234,
+    "lon": -122.6762,
+    "reseau": "AS395409 Neocities",
+    "cdn": "Neocities (anycast)",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Neocities (anycast)) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "Portland",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://elliotjaystocks.com",
+   "domaine": "elliotjaystocks.com",
+   "categorie": "blog",
+   "description": "Site de designer Elliot Jay Stocks",
+   "hebergement": {
+    "ip": "172.67.133.209",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Francisco",
+    "lat": 37.7621,
+    "lon": -122.3971,
+    "reseau": "AS13335 Cloudflare, Inc.",
+    "cdn": "Cloudflare",
+    "confiance": "faible",
+    "remarques": [
+     "IP d'un CDN/anycast (Cloudflare) : la position est celle d'un point de présence ou du siège du CDN, pas du serveur d'origine"
+    ],
+    "source_2": {
+     "ville": "San Francisco",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": false,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://airs.com",
+   "domaine": "airs.com",
+   "categorie": "page perso",
+   "description": "Site perso d'Ian Lance Taylor",
+   "hebergement": {
+    "ip": "64.13.145.90",
+    "cname": null,
+    "pays": "US",
+    "pays_nom": "États-Unis",
+    "ville": "San Jose",
+    "lat": 37.3394,
+    "lon": -121.895,
+    "reseau": "AS11404 Wave Broadband",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "San Jose",
+     "pays": "US"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": null
+  },
+  {
+   "url": "https://davesmyth.com",
+   "domaine": "davesmyth.com",
+   "categorie": "portfolio",
+   "description": "Site de designer",
+   "hebergement": {
+    "ip": "116.203.110.64",
+    "cname": null,
+    "pays": "DE",
+    "pays_nom": "Allemagne",
+    "ville": "Nuremberg",
+    "lat": 49.4542,
+    "lon": 11.0775,
+    "reseau": "AS24940 Hetzner Online GmbH",
+    "cdn": null,
+    "confiance": "haute",
+    "remarques": [],
+    "source_2": {
+     "ville": "Nuremberg",
+     "pays": "DE"
+    }
+   },
+   "iframe": {
+    "autorise": null,
+    "detail": "non testé (limite de requêtes atteinte)"
+   },
+   "jouable_carte": true,
+   "incertain": true,
+   "note": "catégorie non vérifiée"
+  }
+ ]
+}

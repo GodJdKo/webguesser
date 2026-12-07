@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebGuesser</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Web<span>Guesser</span></h1>
+    <div id="hud" hidden>
+      <span id="hud-round"></span>
+      <span id="hud-score"></span>
+    </div>
+  </header>
+
+  <!-- Écran d'accueil -->
+  <section id="screen-menu" class="screen">
+    <p class="intro">On t'envoie sur un site au hasard. À toi de deviner <b>où il est hébergé</b> ou <b>quel genre de site c'est</b>.</p>
+
+    <h2>Source des sites</h2>
+    <div class="choices" data-group="source">
+      <button class="choice selected" data-value="safe">
+        <b>Petit web</b><small>Sites indépendants, safe, façon Marginalia</small>
+      </button>
+      <button class="choice" data-value="hardcore">
+        <b>Hardcore</b><small>Domaines tirés au hasard et trouvés en direct. Aucun filtre.</small>
+      </button>
+    </div>
+
+    <h2>Question</h2>
+    <div class="choices" data-group="question">
+      <button class="choice selected" data-value="where">
+        <b>Où est-il hébergé ?</b><small>Clique sur la carte du monde</small>
+      </button>
+      <button class="choice" data-value="what">
+        <b>Quel type de site ?</b><small>Blog, boutique, forum, expérience…</small>
+      </button>
+    </div>
+
+    <p id="hardcore-warning" class="warning" hidden>
+      ⚠️ Mode hardcore : les sites ne sont pas filtrés. Tu peux tomber sur n'importe quoi (pages parkées, contenu adulte, arnaques).
+      L'aperçu est une capture d'écran et l'iframe est verrouillée, mais n'ouvre le site en vrai qu'à tes risques.
+      En hardcore, seule la question « Où ? » est disponible, car personne ne connaît le type du site à l'avance.
+    </p>
+
+    <button id="btn-start" class="primary">Jouer (5 manches)</button>
+  </section>
+
+  <!-- Écran de jeu -->
+  <section id="screen-game" class="screen" hidden>
+    <div class="layout">
+      <div class="viewer">
+        <div class="viewer-bar">
+          <div class="tabs">
+            <button class="tab selected" data-view="shot">Capture</button>
+            <button class="tab" data-view="frame">Site en direct</button>
+          </div>
+          <span id="site-url" class="url">🔒 adresse cachée</span>
+          <button id="btn-reveal-url" class="small" title="Montre l'adresse, mais divise les points de la manche par deux">Voir l'adresse (-50 %)</button>
+        </div>
+        <div class="viewer-body">
+          <div id="loading" class="loading">Chargement…</div>
+          <img id="shot" alt="Capture d'écran du site" hidden>
+          <iframe id="frame" hidden referrerpolicy="no-referrer"></iframe>
+          <p id="frame-note" class="note" hidden>Page blanche ? Beaucoup de sites interdisent l'affichage dans une iframe. Utilise la capture.</p>
+        </div>
+      </div>
+
+      <div class="answer">
+        <div id="answer-where" hidden>
+          <p class="hint">Clique là où tu penses que le serveur se trouve.</p>
+          <div id="map"></div>
+        </div>
+        <div id="answer-what" hidden>
+          <p class="hint">Quel genre de site est-ce ?</p>
+          <div id="types" class="types"></div>
+        </div>
+        <button id="btn-guess" class="primary" disabled>Valider</button>
+
+        <div id="result" class="result" hidden>
+          <p id="result-title" class="result-title"></p>
+          <p id="result-details"></p>
+          <button id="btn-next" class="primary">Manche suivante</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Écran de fin -->
+  <section id="screen-end" class="screen" hidden>
+    <h2>Partie terminée</h2>
+    <p id="end-score" class="big"></p>
+    <ol id="end-list"></ol>
+    <button id="btn-again" class="primary">Rejouer</button>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/net.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

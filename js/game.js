@@ -1,0 +1,304 @@
+// Logique du jeu.
+const ROUNDS = 5;
+const MAX_POINTS = 5000;
+
+const $ = sel => document.querySelector(sel);
+const settings = { source: "safe", question: "where" };
+let state = null;      // partie en cours
+let roundId = 0;       // sert à ignorer les réponses réseau d'une manche déjà terminée
+let map = null, guessMarker = null, resultLayers = [];
+let SITES = SAFE_SITES.map(s => ({ ...s, mapOK: true, iframeOK: null, description: "", truth: null }));
+let datasetLoaded = false;
+loadDataset().then(list => { if (list && list.length) { SITES = list; datasetLoaded = true; } });
+
+// ---------- Menu ----------
+document.querySelectorAll(".choices").forEach(group => {
+  group.addEventListener("click", e => {
+    const btn = e.target.closest(".choice");
+    if (!btn || btn.disabled) return;
+    group.querySelectorAll(".choice").forEach(b => b.classList.remove("selected"));
+    btn.classList.add("selected");
+    settings[group.dataset.group] = btn.dataset.value;
+    syncMenu();
+  });
+});
+function syncMenu() {
+  const hardcore = settings.source === "hardcore";
+  $("#hardcore-warning").hidden = !hardcore;
+  const whatBtn = document.querySelector('[data-group="question"] [data-value="what"]');
+  whatBtn.disabled = hardcore;
+  if (hardcore && settings.question === "what") {
+    document.querySelector('[data-group="question"] [data-value="where"]').click();
+  }
+}
+$("#btn-start").onclick = startGame;
+$("#btn-again").onclick = () => show("menu");
+
+function show(name) {
+  ["menu", "game", "end"].forEach(s => $("#screen-" + s).hidden = s !== name);
+  $("#hud").hidden = name !== "game";
+}
+
+// ---------- Partie ----------
+function startGame() {
+  state = { round: 0, total: 0, history: [], used: new Set() };
+  show("game");
+  $("#answer-where").hidden = settings.question !== "where";
+  $("#answer-what").hidden = settings.question !== "what";
+  if (settings.question === "where") initMap();
+  if (settings.question === "what") buildTypeButtons();
+  nextRound();
+}
+
+function updateHud() {
+  $("#hud-round").innerHTML = `Manche <b>${state.round}/${ROUNDS}</b>`;
+  $("#hud-score").innerHTML = `Score <b>${state.total}</b>`;
+}
+
+async function nextRound() {
+  if (state.round >= ROUNDS) return endGame();
+  state.round++;
+  const id = ++roundId;
+  const isCurrent = () => id === roundId;
+  updateHud();
+  resetRoundUI();
+
+  const r = { url: null, type: null, truth: null, urlRevealed: false, guess: null, source: "" };
+  state.current = r;
+
+  try {
+    if (settings.source === "hardcore") {
+      setLoading("Recherche d'un site au hasard…");
+      const found = await findLiveDomain(n => isCurrent() && setLoading(`Exploration du web : ${n} domaines testés…`), isCurrent);
+      if (!isCurrent()) return;
+      if (!found) throw new Error("Aucun domaine trouvé, réessaie.");
+      r.url = "http://" + found.domain + "/";
+      r.source = "Domaine tiré au hasard";
+      r.truth = geolocateIP(found.ip).then(g => ({ ...g, ip: found.ip, live: true, cdn: CDN_HINTS.test(g.org || "") }));
+    } else {
+      let site = null;
+      if (settings.question === "where" && Math.random() < 0.5) {
+        setLoading("Tirage d'un site du petit web…");
+        const m = await marginaliaRandomSite();
+        if (!isCurrent()) return;
+        if (m && !state.used.has(m.url)) { site = { url: m.url }; r.source = "Marginalia (au hasard, position détectée en direct)"; }
+      }
+      if (!site) {
+        site = pickSafeSite(settings.question === "where");
+        r.source = datasetLoaded ? "Jeu de données du petit web (145 sites)" : "Liste de secours du prototype";
+      }
+      state.used.add(site.url);
+      r.url = site.url;
+      r.type = site.type || null;
+      r.description = site.description || "";
+      r.iframeOK = site.iframeOK ?? null;
+      r.truth = site.truth ? Promise.resolve(site.truth) : locateSite(site.url, site.fallback);
+    }
+    r.truth.catch(() => {});
+    if (r.guess != null) $("#btn-guess").disabled = false;  // évite une alerte "promesse non gérée" ; l'erreur est traitée à la validation
+  } catch (e) {
+    if (!isCurrent()) return;
+    setLoading(`Impossible de trouver un site : ${e.message}<br><button class="small" onclick="state.round--;nextRound()">Réessayer</button>`);
+    return;
+  }
+
+  // Affichage du site. Si on sait que le site accepte l'iframe, on l'affiche directement.
+  if (r.iframeOK === true) selectView("frame");
+  setLoading("Capture d'écran en cours… (la première fois, ça peut prendre 10 à 30 secondes)");
+  const img = $("#shot");
+  loadScreenshot(img, r.url, (status, n) => {
+    if (status === "ok") { $("#loading").hidden = true; if (currentView() === "shot") img.hidden = false; }
+    else if (status === "waiting") setLoading(`Capture d'écran en cours… (essai ${n + 1}/10)`);
+    else setLoading("La capture n'a pas pu être générée. Essaie l'onglet « Site en direct » ou révèle l'adresse.");
+  }, isCurrent);
+}
+
+function pickSafeSite(needMap) {
+  const base = needMap ? SITES.filter(s => s.mapOK) : SITES;
+  let pool = base.filter(s => !state.used.has(s.url));
+  if (!pool.length) pool = base;
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+function resetRoundUI() {
+  $("#shot").hidden = true;
+  $("#shot").removeAttribute("src");
+  const frame = $("#frame");
+  frame.hidden = true;
+  frame.removeAttribute("src");
+  $("#frame-note").hidden = true;
+  selectView("shot");
+  $("#site-url").textContent = "🔒 adresse cachée";
+  $("#btn-reveal-url").hidden = false;
+  $("#btn-guess").disabled = true;
+  $("#btn-guess").hidden = false;
+  $("#result").hidden = true;
+  document.querySelectorAll(".type").forEach(b => b.className = "type");
+  if (map) {
+    if (guessMarker) { map.removeLayer(guessMarker); guessMarker = null; }
+    resultLayers.forEach(l => map.removeLayer(l)); resultLayers = [];
+    map.setView([25, 10], 2);
+  }
+}
+
+function setLoading(html) {
+  const el = $("#loading");
+  el.innerHTML = html;
+  el.hidden = false;
+}
+
+// ---------- Visionneuse : capture ou iframe ----------
+document.querySelector(".tabs").addEventListener("click", e => {
+  const tab = e.target.closest(".tab");
+  if (tab) selectView(tab.dataset.view);
+});
+function currentView() { return document.querySelector(".tab.selected").dataset.view; }
+function selectView(view) {
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("selected", t.dataset.view === view));
+  const r = state?.current;
+  const img = $("#shot"), frame = $("#frame");
+  if (view === "frame" && r?.url) {
+    if (!frame.getAttribute("src")) {
+      // En hardcore : aucune permission (pas de scripts, pas de formulaires, pas de pop-ups).
+      frame.setAttribute("sandbox", settings.source === "hardcore" ? "" : "allow-scripts allow-same-origin allow-forms");
+      frame.src = r.url;
+    }
+    img.hidden = true;
+    frame.hidden = false;
+    $("#frame-note").hidden = false;
+    $("#loading").hidden = true;
+  } else {
+    frame.hidden = true;
+    $("#frame-note").hidden = true;
+    if (img.complete && img.naturalWidth === SHOT_W) img.hidden = false;
+    else if (r?.url) $("#loading").hidden = false;
+  }
+}
+
+$("#btn-reveal-url").onclick = () => {
+  const r = state.current;
+  if (!r?.url) return;
+  r.urlRevealed = true;
+  showUrl(r.url);
+};
+function showUrl(url) {
+  const safe = url.replace(/"/g, "%22");
+  $("#site-url").innerHTML = `<a href="${safe}" target="_blank" rel="noopener noreferrer">${escapeHtml(url)}</a>`;
+  $("#btn-reveal-url").hidden = true;
+}
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// ---------- Réponse : carte ----------
+function initMap() {
+  if (!map) {
+    map = L.map("map", { worldCopyJump: true, minZoom: 1 }).setView([25, 10], 2);
+    // Fond de carte sans noms de pays ni de villes, pour ne pas trop aider.
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      subdomains: "abcd", maxZoom: 10,
+    }).addTo(map);
+    map.on("click", e => {
+      if (!$("#result").hidden) return;
+      const ll = e.latlng.wrap();
+      if (guessMarker) guessMarker.setLatLng(ll); else guessMarker = L.marker(ll).addTo(map);
+      state.current.guess = [ll.lat, ll.lng];
+      $("#btn-guess").disabled = !state.current.url;
+    });
+  }
+  setTimeout(() => map.invalidateSize(), 50);
+}
+
+// ---------- Réponse : type de site ----------
+function buildTypeButtons() {
+  const box = $("#types");
+  box.innerHTML = "";
+  for (const [key, label] of Object.entries(TYPES)) {
+    const b = document.createElement("button");
+    b.className = "type";
+    b.dataset.type = key;
+    b.textContent = label;
+    b.onclick = () => {
+      if (!$("#result").hidden) return;
+      box.querySelectorAll(".type").forEach(x => x.classList.remove("selected"));
+      b.classList.add("selected");
+      state.current.guess = key;
+      $("#btn-guess").disabled = !state.current.url;
+    };
+    box.appendChild(b);
+  }
+}
+
+// ---------- Validation et score ----------
+$("#btn-guess").onclick = async () => {
+  const r = state.current;
+  if (!r?.url || r.guess == null) return;
+  const id = roundId;
+  $("#btn-guess").disabled = true;
+  let points = 0, title = "", details = "";
+
+  if (settings.question === "what") {
+    const ok = r.guess === r.type;
+    points = ok ? MAX_POINTS : 0;
+    document.querySelector(`.type[data-type="${r.type}"]`).classList.add("correct");
+    if (!ok) document.querySelector(`.type[data-type="${r.guess}"]`).classList.add("wrong");
+    title = ok ? "Bien vu !" : "Raté";
+    details = `C'était : <b>${TYPES[r.type]}</b>.`;
+    if (r.description) details += `<br>${escapeHtml(r.description)}`;
+  } else {
+    $("#btn-guess").textContent = "Localisation du serveur…";
+    let t;
+    try { t = await r.truth; }
+    catch (e) {
+      if (id !== roundId) return;
+      $("#btn-guess").textContent = "Valider";
+      title = "Serveur introuvable";
+      details = "Impossible de géolocaliser ce site (services de localisation injoignables). Manche annulée, 0 point.";
+      return finishRound(r, 0, title, details);
+    }
+    if (id !== roundId) return;
+    $("#btn-guess").textContent = "Valider";
+    const km = haversineKm(r.guess[0], r.guess[1], t.lat, t.lon);
+    points = Math.round(MAX_POINTS * Math.exp(-km / 2000));
+    const where = [t.city, t.country].filter(Boolean).join(", ") || "position estimée";
+    title = `${Math.round(km).toLocaleString("fr-FR")} km d'écart`;
+    details = `Serveur : <b>${escapeHtml(where)}</b>`;
+    if (t.ip) details += `<br>IP ${escapeHtml(t.ip)}${t.org ? " · " + escapeHtml(t.org) : ""}`;
+    if (!t.live) details += `<br><span class="tag">estimé</span> La détection en direct a échoué : position approximative tirée de la liste du prototype.`;
+    if (r.description) details += `<br>${escapeHtml(r.description)}`;
+    if (t.confidence === "moyenne") details += `<br><span class="tag">position moyennement sûre</span>`;
+    if (t.cdn) details += `<br><span class="tag">CDN</span> Ce site passe par un réseau de diffusion : la position est celle du CDN, pas forcément celle du serveur d'origine.`;
+    // Affichage sur la carte
+    const truthLL = [t.lat, t.lon];
+    const truthMarker = L.circleMarker(truthLL, { radius: 9, color: "#0a7d4f", fillColor: "#5ad19a", fillOpacity: 1 }).addTo(map);
+    const line = L.polyline([r.guess, truthLL], { color: "#ef6b6b", dashArray: "6 6" }).addTo(map);
+    resultLayers.push(truthMarker, line);
+    map.fitBounds(L.latLngBounds([r.guess, truthLL]).pad(0.3), { maxZoom: 5 });
+  }
+
+  if (r.urlRevealed) { points = Math.floor(points / 2); details += "<br><small>Adresse révélée : points divisés par deux.</small>"; }
+  finishRound(r, points, title, details);
+};
+
+function finishRound(r, points, title, details) {
+  state.total += points;
+  state.history.push({ url: r.url, points, type: r.type });
+  updateHud();
+  showUrl(r.url);
+  $("#result-title").textContent = `${title} · +${points} pts`;
+  $("#result-details").innerHTML = details + `<br><small>Source : ${escapeHtml(r.source)}</small>`;
+  $("#btn-guess").hidden = true;
+  $("#result").hidden = false;
+  $("#btn-next").textContent = state.round >= ROUNDS ? "Voir le score final" : "Manche suivante";
+}
+$("#btn-next").onclick = () => nextRound();
+
+function endGame() {
+  roundId++;
+  show("end");
+  $("#end-score").textContent = `${state.total.toLocaleString("fr-FR")} / ${(ROUNDS * MAX_POINTS).toLocaleString("fr-FR")} pts`;
+  $("#end-list").innerHTML = state.history.map(h =>
+    `<li><a href="${h.url.replace(/"/g, "%22")}" target="_blank" rel="noopener noreferrer">${escapeHtml(h.url)}</a> : ${h.points} pts</li>`
+  ).join("");
+}
